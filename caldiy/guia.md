@@ -31,5 +31,5 @@ En Windows, clónalo en Git Bash como administrador con git clone -c core.symlin
 Quiero instalar y probar Cal.diy (https://github.com/calcom/cal.diy).
 1. Lee su README oficial y sigue sus pasos para mi sistema operativo.
 2. Antes de empezar, revisa que mi equipo tenga lo que pide: Tu propio servidor; Docker y Docker Compose para la prueba rápida.
-3. Usa solo instrucciones y descargas de el repo de GitHub o https://cal.diy. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
+3. Usa solo instrucciones y descargas del repo de GitHub o de https://cal.diy. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
 Al terminar, dime cómo compruebo que funciona y cómo lo desinstalo.

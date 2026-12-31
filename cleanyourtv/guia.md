@@ -25,5 +25,5 @@ El README trae tres pasos para hacerlo con un asistente de programación, y los 
 Quiero instalar y probar CleanYourTV (https://github.com/Gathin23/cleanyourtv).
 1. Lee su README oficial y sigue sus pasos para mi sistema operativo.
 2. Antes de empezar, revisa que mi equipo tenga lo que pide: Una tele Android TV o Google TV en modo de desarrollador; Una compu en la misma red con Python 3, un JDK del 17 al 22 y Android SDK 34 (o una de las apps de la comunidad en cleanyour.tv/app).
-3. Usa solo instrucciones y descargas de el repo de GitHub o https://cleanyour.tv. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
+3. Usa solo instrucciones y descargas del repo de GitHub o de https://cleanyour.tv. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
 Al terminar, dime cómo compruebo que funciona y cómo lo desinstalo.

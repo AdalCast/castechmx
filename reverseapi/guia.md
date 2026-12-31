@@ -29,5 +29,5 @@ reverse-api-engineer
 Quiero instalar y probar Reverse API Engineer (https://github.com/kalil0321/reverse-api-engineer).
 1. Lee su README oficial y sigue sus pasos para mi sistema operativo.
 2. Antes de empezar, revisa que mi equipo tenga lo que pide: uv (el gestor de Python); Un agente que tú pagas, como Claude Code, Codex, Cursor u OpenCode.
-3. Usa solo instrucciones y descargas de el repo de GitHub o https://reverseapi.dev. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
+3. Usa solo instrucciones y descargas del repo de GitHub o de https://reverseapi.dev. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
 Al terminar, dime cómo compruebo que funciona y cómo lo desinstalo.

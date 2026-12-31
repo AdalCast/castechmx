@@ -36,5 +36,5 @@ open app/build/Freefall.app
 Quiero instalar y probar Freefall (https://github.com/walidboulanouar/freefall).
 1. Lee su README oficial y sigue sus pasos para mi sistema operativo.
 2. Antes de empezar, revisa que mi equipo tenga lo que pide: Mac con Apple silicon y macOS 14 o más nuevo (las Mac con Intel no están soportadas); La llave de un modelo de IA, o el modo Demo sin llave; Para compilarlo tú: Command Line Tools de Xcode y Python 3.11 o más nuevo.
-3. Usa solo instrucciones y descargas de el repo de GitHub o freefall.run. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
+3. Usa solo instrucciones y descargas del repo de GitHub o de freefall.run. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
 Al terminar, dime cómo compruebo que funciona y cómo lo desinstalo.

@@ -27,5 +27,5 @@ Las apps de escritorio se bajan de cap.so. Tu Cap Web propio queda en http://loc
 Quiero instalar y probar Cap (https://github.com/CapSoftware/Cap).
 1. Lee su README oficial y sigue sus pasos para mi sistema operativo.
 2. Antes de empezar, dime qué necesita y revisa que mi equipo lo tenga.
-3. Usa solo instrucciones y descargas de el repo de GitHub o https://cap.so. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
+3. Usa solo instrucciones y descargas del repo de GitHub o de https://cap.so. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
 Al terminar, dime cómo compruebo que funciona y cómo lo desinstalo.

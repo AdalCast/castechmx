@@ -34,6 +34,6 @@ Baja el iDroid-*.apk de la página de Releases, instálalo y sigue la guía de l
 Quiero instalar y probar iDroid (https://github.com/tiann/iDroid).
 1. Lee su README oficial y sigue sus pasos para mi sistema operativo.
 2. Antes de empezar, revisa que mi equipo tenga lo que pide: Procesador arm64 compatible y Android 11 o más nuevo con un GPU soportado; 6 GB de RAM mínimo (8 recomendados); 50 GB libres para iOS.
-3. Usa solo instrucciones y descargas de el repo de GitHub o https://idroid.run/. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
+3. Usa solo instrucciones y descargas del repo de GitHub o de https://idroid.run/. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
 Primero revisa si mi celular cumple los requisitos de KNOWN-ISSUES.md.
 Al terminar, dime cómo compruebo que funciona y cómo lo desinstalo.

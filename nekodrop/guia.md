@@ -27,6 +27,6 @@ Baja nekodrop--setup.exe de la página de Releases del repo o de nekodrop.studio
 Quiero instalar y probar nekodrop (https://github.com/zheznanohana/nekodrop).
 1. Lee su README oficial y sigue sus pasos para mi sistema operativo.
 2. Antes de empezar, revisa que mi equipo tenga lo que pide: Windows 10 (versión 2004 o más nueva) u 11 de 64 bits; Una tarjeta Wi-Fi compatible (Intel, MediaTek o Realtek); Bluetooth encendido.
-3. Usa solo instrucciones y descargas de el repo de GitHub o https://nekodrop.studiozhe.com. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
+3. Usa solo instrucciones y descargas del repo de GitHub o de https://nekodrop.studiozhe.com. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
 Antes de instalar, ayúdame a crear un punto de restauración de Windows.
 Al terminar, dime cómo compruebo que funciona y cómo lo desinstalo.

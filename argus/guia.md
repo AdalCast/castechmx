@@ -25,5 +25,5 @@ Baja el instalador o la versión portátil desde la página de Releases o desde 
 Quiero instalar y probar Argus (https://github.com/Ray-lea/Argus).
 1. Lee su README oficial y sigue sus pasos para mi sistema operativo.
 2. Antes de empezar, revisa que mi equipo tenga lo que pide: Windows 10 22H2 o más nuevo, o Windows 11 (x64 o ARM64); Gráficos con DirectX 11.
-3. Usa solo instrucciones y descargas de el repo de GitHub o https://argustask.com. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
+3. Usa solo instrucciones y descargas del repo de GitHub o de https://argustask.com. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
 Al terminar, dime cómo compruebo que funciona y cómo lo desinstalo.

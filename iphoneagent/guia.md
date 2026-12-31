@@ -29,6 +29,6 @@ Flashea la placa desde Chrome o Edge en manina.ai/install (unos 30 segundos) y s
 Quiero instalar y probar ESP32 iPhone Agent (https://github.com/onehumanbeing/esp32-iphone-agent).
 1. Lee su README oficial y sigue sus pasos para mi sistema operativo.
 2. Antes de empezar, revisa que mi equipo tenga lo que pide: Una placa ESP32-S3 (recomiendan la Seeed Studio XIAO ESP32S3 con antena externa); Un cable USB-C de datos; iPhone con iOS 16.4 o más nuevo y la app Manina AI; Un modelo de visión (su línea gratis, su API o uno compatible con OpenAI).
-3. Usa solo instrucciones y descargas de el repo de GitHub o https://manina.ai/llm?ref=github. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
+3. Usa solo instrucciones y descargas del repo de GitHub o de https://manina.ai/llm?ref=github. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
 4. Si hay que flashear una placa, avísame antes, porque se borra lo que tenga.
 Al terminar, dime cómo compruebo que funciona y cómo lo desinstalo.

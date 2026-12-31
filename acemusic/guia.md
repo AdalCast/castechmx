@@ -28,5 +28,5 @@ También hay instaladores .dmg, .exe y .msi en la página de Releases. Si tu com
 Quiero instalar y probar ACE Music (https://github.com/ACE-Music/ACE-Music-V1-Flash).
 1. Lee su README oficial y sigue sus pasos para mi sistema operativo.
 2. Antes de empezar, revisa que mi equipo tenga lo que pide: Tarjeta de video de 8 GB o más; 13 GB de espacio.
-3. Usa solo instrucciones y descargas de el repo de GitHub o https://acemusic.ai. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
+3. Usa solo instrucciones y descargas del repo de GitHub o de https://acemusic.ai. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
 Al terminar, dime cómo compruebo que funciona y cómo lo desinstalo.

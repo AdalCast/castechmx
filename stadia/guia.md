@@ -26,6 +26,6 @@ Conecta la XIAO con el botón BOOT presionado, abre larsenglund.github.io/stadia
 Quiero instalar y probar Stadia S3 Bridge (https://github.com/larsenglund/stadia-s3-bridge).
 1. Lee su README oficial y sigue sus pasos para mi sistema operativo.
 2. Antes de empezar, revisa que mi equipo tenga lo que pide: Una Seeed Studio XIAO ESP32S3 (7.49 dólares en Seeed, diciembre de 2026) con su antena; Un cable USB-C de datos (los de solo carga no sirven); De 1 a 4 controles de Stadia con la actualización a Bluetooth; Windows 10 u 11 con Edge o Chrome.
-3. Usa solo instrucciones y descargas de el repo de GitHub o https://larsenglund.github.io/stadia-s3-bridge/. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
+3. Usa solo instrucciones y descargas del repo de GitHub o de https://larsenglund.github.io/stadia-s3-bridge/. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
 4. Si hay que flashear una placa, avísame antes, porque se borra lo que tenga.
 Al terminar, dime cómo compruebo que funciona y cómo lo desinstalo.

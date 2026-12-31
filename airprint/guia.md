@@ -37,6 +37,6 @@ Conecta el ESP32-S3 a tu compu por el puerto COM (no el que dice USB). Opcional,
 Quiero instalar y probar esp32-usb-to-airprint (https://github.com/ngxson/esp32-usb-to-airprint).
 1. Lee su README oficial y sigue sus pasos para mi sistema operativo.
 2. Antes de empezar, revisa que mi equipo tenga lo que pide: Una placa ESP32-S3 con dos puertos USB-C; Una impresora de la lista probada (algunas Canon PIXMA, Brother, HP Deskjet y Kyocera); PlatformIO para compilarlo.
-3. Usa solo instrucciones y descargas de el repo de GitHub. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
+3. Usa solo instrucciones y descargas del repo de GitHub. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
 4. Si hay que flashear una placa, avísame antes, porque se borra lo que tenga.
 Al terminar, dime cómo compruebo que funciona y cómo lo desinstalo.

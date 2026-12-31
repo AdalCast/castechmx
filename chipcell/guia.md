@@ -26,7 +26,7 @@ Los pasos para flashear el firmware y dar de alta la SIM están en docs/getting-
 Quiero instalar y probar ChipCell (https://github.com/whstudio123/ChipCell).
 1. Lee su README oficial y sigue sus pasos para mi sistema operativo.
 2. Antes de empezar, revisa que mi equipo tenga lo que pide: Una placa ESP32-S31-Function-CoreBoard-1 (N16R16); Un celular con banda 41 y una SIM de pruebas programable; Un laboratorio blindado y autorizado.
-3. Usa solo instrucciones y descargas de el repo de GitHub. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
+3. Usa solo instrucciones y descargas del repo de GitHub. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
 4. Si hay que flashear una placa, avísame antes, porque se borra lo que tenga.
 No lo pongas a transmitir. Solo explícame los pasos; transmitir solo se permite en un laboratorio blindado y autorizado.
 Al terminar, dime cómo compruebo que funciona y cómo lo desinstalo.

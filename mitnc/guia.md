@@ -20,5 +20,5 @@ No se instala. Para usarla, copias el texto de la licencia del repo al archivo L
 Quiero instalar y probar MITNC (https://github.com/the-shop/mitnc).
 1. Lee su README oficial y sigue sus pasos para mi sistema operativo.
 2. Antes de empezar, dime qué necesita y revisa que mi equipo lo tenga.
-3. Usa solo instrucciones y descargas de el repo de GitHub. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
+3. Usa solo instrucciones y descargas del repo de GitHub. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
 Al terminar, dime cómo compruebo que funciona y cómo lo desinstalo.

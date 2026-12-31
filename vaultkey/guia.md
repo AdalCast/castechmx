@@ -26,5 +26,5 @@ Flashéalo desde su página en mohammask.github.io/VaultKey-S3 con el botón BOO
 Quiero instalar y probar VaultKey-S3 (https://github.com/Mohammask/VaultKey-S3).
 1. Lee su README oficial y sigue sus pasos para mi sistema operativo.
 2. Antes de empezar, revisa que mi equipo tenga lo que pide: Un ESP32-S3 con USB-OTG nativo y 4 MB de flash o más (probado en el ESP32-S3 SuperMini); Un cable USB-C de datos, y un adaptador OTG si lo conectas directo al Android; Un celular Android para la app.
-3. Usa solo instrucciones y descargas de el repo de GitHub o https://mohammask.github.io/VaultKey-S3/. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
+3. Usa solo instrucciones y descargas del repo de GitHub o de https://mohammask.github.io/VaultKey-S3/. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
 Al terminar, dime cómo compruebo que funciona y cómo lo desinstalo.

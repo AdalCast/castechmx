@@ -26,5 +26,5 @@ Baja el instalador de tu sistema desde la página de Releases. En Mac dale permi
 Quiero instalar y probar TailRemote (https://github.com/LewisOrton/tailremote).
 1. Lee su README oficial y sigue sus pasos para mi sistema operativo.
 2. Antes de empezar, revisa que mi equipo tenga lo que pide: En la compu que vas a controlar: macOS 14 o más nuevo con Apple silicon, Windows 10 u 11 (x64) o Linux con Wayland; Fuera de tu red, Tailscale (pide cuenta) u otra VPN.
-3. Usa solo instrucciones y descargas de el repo de GitHub o https://tailremote.com. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
+3. Usa solo instrucciones y descargas del repo de GitHub o de https://tailremote.com. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
 Al terminar, dime cómo compruebo que funciona y cómo lo desinstalo.

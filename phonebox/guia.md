@@ -27,5 +27,5 @@ En Windows baja PhoneBox--win-x64-setup.exe de la página de Releases e instála
 Quiero instalar y probar PhoneBox (https://github.com/ersinkoc/phonebox).
 1. Lee su README oficial y sigue sus pasos para mi sistema operativo.
 2. Antes de empezar, revisa que mi equipo tenga lo que pide: Android 5 o más nuevo (recomiendan 6); Windows, Linux o macOS en la compu; Por USB, cable de datos y depuración USB; por Wi-Fi no hace falta ninguno.
-3. Usa solo instrucciones y descargas de el repo de GitHub o https://ersinkoc.github.io/phonebox/. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
+3. Usa solo instrucciones y descargas del repo de GitHub o de https://ersinkoc.github.io/phonebox/. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
 Al terminar, dime cómo compruebo que funciona y cómo lo desinstalo.

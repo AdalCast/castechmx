@@ -29,6 +29,6 @@ No se instala; se usa en circuitplan.com, gratis y sin cuenta. También tiene un
 Quiero instalar y probar CircuitPlan (https://github.com/boraiks/circuitplan.com).
 1. Lee su README oficial y sigue sus pasos para mi sistema operativo.
 2. Antes de empezar, revisa que mi equipo tenga lo que pide: Una protoboard grande, de 830 agujeros.
-3. Usa solo instrucciones y descargas de el repo de GitHub o https://circuitplan.com. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
+3. Usa solo instrucciones y descargas del repo de GitHub o de https://circuitplan.com. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
 4. Si hay que flashear una placa, avísame antes, porque se borra lo que tenga.
 Al terminar, dime cómo compruebo que funciona y cómo lo desinstalo.

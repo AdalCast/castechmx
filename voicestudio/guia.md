@@ -34,5 +34,5 @@ También hay DMG, instalador de Windows y paquete AUR en la página de Releases.
 Quiero instalar y probar VoiceStudio (https://github.com/debpalash/VoiceStudio).
 1. Lee su README oficial y sigue sus pasos para mi sistema operativo.
 2. Antes de empezar, revisa que mi equipo tenga lo que pide: Mac con Apple silicon, Windows o Linux (en Mac con Intel solo la interfaz, conectada a otra compu); Una tarjeta de video ayuda; con poca memoria de video puede usar el procesador y modelos más chicos.
-3. Usa solo instrucciones y descargas de el repo de GitHub o https://voicestudio.sh. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
+3. Usa solo instrucciones y descargas del repo de GitHub o de https://voicestudio.sh. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
 Al terminar, dime cómo compruebo que funciona y cómo lo desinstalo.

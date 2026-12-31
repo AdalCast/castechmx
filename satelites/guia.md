@@ -32,6 +32,6 @@ Después abre http://127.0.0.1:8080. Para la placa, baja el archivo de tu chip d
 Quiero instalar y probar ESP32 Space Observatory (https://github.com/Keven-Crick/esp32-space-observatory).
 1. Lee su README oficial y sigue sus pasos para mi sistema operativo.
 2. Antes de empezar, revisa que mi equipo tenga lo que pide: Una Seeed XIAO ESP32-C6 o un ESP32-S3 con USB nativo; Un cable USB-C de datos y una ventana con vista al cielo; Una Raspberry Pi, una compu con Linux o una Mac, con Python 3.11 o más nuevo.
-3. Usa solo instrucciones y descargas de el repo de GitHub o https://listentospace.com/. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
+3. Usa solo instrucciones y descargas del repo de GitHub o de https://listentospace.com/. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
 4. Si hay que flashear una placa, avísame antes, porque se borra lo que tenga.
 Al terminar, dime cómo compruebo que funciona y cómo lo desinstalo.

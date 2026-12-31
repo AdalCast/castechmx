@@ -26,7 +26,7 @@ Empieza por docs/getting-started.md del repo; ahí está la guía de tu aparato 
 Quiero instalar y probar TECHO5 (https://github.com/HuskerMinion/techo5).
 1. Lee su README oficial y sigue sus pasos para mi sistema operativo.
 2. Antes de empezar, revisa que mi equipo tenga lo que pide: Home Assistant; Un Echo compatible (la tabla de aparatos está en el README); Desbloquear antes el aparato con el exploit que indique su guía.
-3. Usa solo instrucciones y descargas de el repo de GitHub o https://github.com/HuskerMinion/techo5/blob/main/docs/show-quick-start.md. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
+3. Usa solo instrucciones y descargas del repo de GitHub. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
 4. Si hay que flashear una placa, avísame antes, porque se borra lo que tenga.
 El desbloqueo del Echo lo hago yo a mano. Tú solo prepara la compu y dime qué guía de mi aparato seguir.
 Al terminar, dime cómo compruebo que funciona y cómo lo desinstalo.

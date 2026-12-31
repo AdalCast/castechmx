@@ -28,6 +28,6 @@ Abre CeloArcade.ino en Arduino IDE, elige tu placa y dale Subir. Después conéc
 Quiero instalar y probar Celo Arcade (https://github.com/celobytes/CeloArcade).
 1. Lee su README oficial y sigue sus pasos para mi sistema operativo.
 2. Antes de empezar, revisa que mi equipo tenga lo que pide: Un ESP32 con 4 MB de flash o más (probado en el ESP32-C3 SuperMini; también S3, S2, C6 y el ESP32 clásico); Arduino IDE 2.x con el paquete esp32 de Espressif; Una tele o computadora con navegador y Wi-Fi de 2.4 GHz.
-3. Usa solo instrucciones y descargas de el repo de GitHub. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
+3. Usa solo instrucciones y descargas del repo de GitHub. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
 4. Si hay que flashear una placa, avísame antes, porque se borra lo que tenga.
 Al terminar, dime cómo compruebo que funciona y cómo lo desinstalo.

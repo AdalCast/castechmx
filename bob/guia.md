@@ -23,5 +23,5 @@ Pídele a tu agente que lo instale con tools/install.sh en Linux o Mac, o tools/
 Quiero instalar y probar Bob (https://github.com/Bndrwe/bob).
 1. Lee su README oficial y sigue sus pasos para mi sistema operativo.
 2. Antes de empezar, revisa que mi equipo tenga lo que pide: Un agente con terminal (Claude Code, Codex, Cursor u otro), o una app con MCP como Claude Desktop.
-3. Usa solo instrucciones y descargas de el repo de GitHub o https://github.com/bndrwe/bob/releases/latest. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
+3. Usa solo instrucciones y descargas del repo de GitHub. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
 Al terminar, dime cómo compruebo que funciona y cómo lo desinstalo.

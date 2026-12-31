@@ -27,5 +27,5 @@ O copia la carpeta skills/papercraft/ a la carpeta de skills de tu agente y píd
 Quiero instalar y probar papercraft (https://github.com/xikhar/papercraft).
 1. Lee su README oficial y sigue sus pasos para mi sistema operativo.
 2. Antes de empezar, revisa que mi equipo tenga lo que pide: Un agente que soporte Agent Skills (Claude Code, Codex, Cursor, Gemini CLI, OpenCode y otros); Node.js para el comando npx.
-3. Usa solo instrucciones y descargas de el repo de GitHub. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
+3. Usa solo instrucciones y descargas del repo de GitHub. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
 Al terminar, dime cómo compruebo que funciona y cómo lo desinstalo.

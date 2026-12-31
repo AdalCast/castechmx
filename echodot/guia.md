@@ -30,7 +30,7 @@ El script hace todo menos el desbloqueo, que haces a mano siguiendo el hilo de X
 Quiero instalar y probar echo-dot-assist (https://github.com/Gamer92000/echo-dot-assist).
 1. Lee su README oficial y sigue sus pasos para mi sistema operativo.
 2. Antes de empezar, revisa que mi equipo tenga lo que pide: Home Assistant; Una compu con Linux (sirve una USB en vivo) con adb, fastboot, python3, make, unzip y debugfs; Que el Echo no se haya actualizado; no lo configures con la app de Alexa.
-3. Usa solo instrucciones y descargas de el repo de GitHub. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
+3. Usa solo instrucciones y descargas del repo de GitHub. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
 4. Si hay que flashear una placa, avísame antes, porque se borra lo que tenga.
 El desbloqueo del Echo lo hago yo a mano. Antes de borrar el Echo, espera a que yo lo confirme.
 Al terminar, dime cómo compruebo que funciona y cómo lo desinstalo.

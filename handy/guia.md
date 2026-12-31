@@ -30,5 +30,5 @@ Baja la última versión de la página de Releases o de handy.computer, dale los
 Quiero instalar y probar Handy (https://github.com/cjpais/Handy).
 1. Lee su README oficial y sigue sus pasos para mi sistema operativo.
 2. Antes de empezar, revisa que mi equipo tenga lo que pide: Windows, Mac o Linux; Permisos de micrófono y accesibilidad.
-3. Usa solo instrucciones y descargas de el repo de GitHub o https://handy.computer. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
+3. Usa solo instrucciones y descargas del repo de GitHub o de https://handy.computer. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
 Al terminar, dime cómo compruebo que funciona y cómo lo desinstalo.

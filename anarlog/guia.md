@@ -29,5 +29,5 @@ Para Windows y Linux hay instalador, Microsoft Store, repositorio APT y AppImage
 Quiero instalar y probar anarlog (https://github.com/fastrepl/anarlog).
 1. Lee su README oficial y sigue sus pasos para mi sistema operativo.
 2. Antes de empezar, revisa que mi equipo tenga lo que pide: macOS 15 o más nuevo, Windows 10 u 11 (x64), o Linux (Debian 13, Ubuntu 24.04 o más nuevo, Arch u otro con glibc 2.39); Tu propia llave de un modelo de IA para los resúmenes.
-3. Usa solo instrucciones y descargas de el repo de GitHub o https://anarlog.so. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
+3. Usa solo instrucciones y descargas del repo de GitHub o de https://anarlog.so. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
 Al terminar, dime cómo compruebo que funciona y cómo lo desinstalo.

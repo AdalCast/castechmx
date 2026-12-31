@@ -28,5 +28,5 @@ El laberinto queda en http://tarnwick.localhost:8088 y el panel en http://localh
 Quiero instalar y probar Trapman (https://github.com/colombo-77/Trapman).
 1. Lee su README oficial y sigue sus pasos para mi sistema operativo.
 2. Antes de empezar, revisa que mi equipo tenga lo que pide: Node.js 20 o más nuevo; Para ponerlo en internet, tu propio servidor y un dominio (el repo usa Cloudflare).
-3. Usa solo instrucciones y descargas de el repo de GitHub. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
+3. Usa solo instrucciones y descargas del repo de GitHub. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
 Al terminar, dime cómo compruebo que funciona y cómo lo desinstalo.

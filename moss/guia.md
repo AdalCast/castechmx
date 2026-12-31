@@ -33,5 +33,5 @@ Si falla la instalación de pynini o WeTextProcessing, el README trae los pasos 
 Quiero instalar y probar MOSS-TTS-Nano (https://github.com/OpenMOSS/MOSS-TTS-Nano).
 1. Lee su README oficial y sigue sus pasos para mi sistema operativo.
 2. Antes de empezar, revisa que mi equipo tenga lo que pide: Python 3.12 (recomiendan un entorno limpio con Conda).
-3. Usa solo instrucciones y descargas de el repo de GitHub o https://www.moss-ai.com/models/moss-tts-nano. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
+3. Usa solo instrucciones y descargas del repo de GitHub o de https://www.moss-ai.com/models/moss-tts-nano. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
 Al terminar, dime cómo compruebo que funciona y cómo lo desinstalo.

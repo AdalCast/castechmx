@@ -27,5 +27,5 @@ Baja el APK de la página de Releases, elige el idioma de Windows y toca "Downlo
 Quiero instalar y probar PocketNT (https://github.com/everettjf/PocketNT).
 1. Lee su README oficial y sigue sus pasos para mi sistema operativo.
 2. Antes de empezar, revisa que mi equipo tenga lo que pide: Un celular o tablet ARM64 con Android 10 o más nuevo; Unos 14 GB libres; Una licencia de Windows 11.
-3. Usa solo instrucciones y descargas de el repo de GitHub o https://pocketnt.com. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
+3. Usa solo instrucciones y descargas del repo de GitHub o de https://pocketnt.com. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
 Al terminar, dime cómo compruebo que funciona y cómo lo desinstalo.

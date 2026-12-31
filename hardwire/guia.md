@@ -39,6 +39,6 @@ Abre una terminal nueva y arráncalo; se abre en tu navegador.
 Quiero instalar y probar Hardwire (https://github.com/Keven-Crick/hardwire).
 1. Lee su README oficial y sigue sus pasos para mi sistema operativo.
 2. Antes de empezar, revisa que mi equipo tenga lo que pide: Un agente: Codex, Claude, Antigravity o Grok Build; o una llave de OpenAI, Anthropic, Google, xAI, OpenRouter, DeepSeek o Qwen; o un modelo local con Ollama o LM Studio; Para Codex o Claude, Node.js 22 o más nuevo.
-3. Usa solo instrucciones y descargas de el repo de GitHub o https://kevencrick.com/p/hardwire/. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
+3. Usa solo instrucciones y descargas del repo de GitHub o de https://kevencrick.com/p/hardwire/. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
 4. Si hay que flashear una placa, avísame antes, porque se borra lo que tenga.
 Al terminar, dime cómo compruebo que funciona y cómo lo desinstalo.

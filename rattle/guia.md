@@ -20,5 +20,5 @@ Compila el compilador siguiendo rattle/README.md y lee la guía en rattle/docs/G
 Quiero instalar y probar Rattle (https://github.com/anthropics/rattle).
 1. Lee su README oficial y sigue sus pasos para mi sistema operativo.
 2. Antes de empezar, dime qué necesita y revisa que mi equipo lo tenga.
-3. Usa solo instrucciones y descargas de el repo de GitHub. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
+3. Usa solo instrucciones y descargas del repo de GitHub. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
 Al terminar, dime cómo compruebo que funciona y cómo lo desinstalo.

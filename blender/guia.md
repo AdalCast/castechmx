@@ -31,5 +31,5 @@ Después pídele algo como "Rebuild this room in Blender from mi-video.mp4. The 
 Quiero instalar y probar Blender Anything (https://github.com/TiElixir/blender-anything).
 1. Lee su README oficial y sigue sus pasos para mi sistema operativo.
 2. Antes de empezar, revisa que mi equipo tenga lo que pide: Blender 5; ffmpeg; Python 3.10 o más nuevo; Un agente de IA que lea skills (solo lo han probado con Claude Code).
-3. Usa solo instrucciones y descargas de el repo de GitHub. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
+3. Usa solo instrucciones y descargas del repo de GitHub. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
 Al terminar, dime cómo compruebo que funciona y cómo lo desinstalo.

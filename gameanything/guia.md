@@ -32,5 +32,5 @@ Para usarlo en tu agente, desde la carpeta del repo corre scripts/install.sh apu
 Quiero instalar y probar Game-Anything (https://github.com/HKUDS/Game-Anything).
 1. Lee su README oficial y sigue sus pasos para mi sistema operativo.
 2. Antes de empezar, revisa que mi equipo tenga lo que pide: Node.js 20.10 o más nuevo; Para crear juegos, un agente que programe (Codex, Claude Code, Gemini CLI, Cursor, OpenCode y otros).
-3. Usa solo instrucciones y descargas de el repo de GitHub o https://agx.cool. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
+3. Usa solo instrucciones y descargas del repo de GitHub o de https://agx.cool. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
 Al terminar, dime cómo compruebo que funciona y cómo lo desinstalo.

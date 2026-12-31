@@ -31,5 +31,5 @@ En Windows baja el ZIP de Releases, desempácalo, corre tinydroid-v<versión>.ex
 Quiero instalar y probar Tinydroid (https://github.com/zhinea/tinydroid).
 1. Lee su README oficial y sigue sus pasos para mi sistema operativo.
 2. Antes de empezar, revisa que mi equipo tenga lo que pide: Windows 10 (1803 o más nuevo) de 64 bits, o Linux x86-64.
-3. Usa solo instrucciones y descargas de el repo de GitHub o https://tinydroid.biome.id. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
+3. Usa solo instrucciones y descargas del repo de GitHub o de https://tinydroid.biome.id. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
 Al terminar, dime cómo compruebo que funciona y cómo lo desinstalo.
