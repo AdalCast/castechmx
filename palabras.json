@@ -1,0 +1,359 @@
+{
+ "SMOOTH": {
+  "repo": "fursonek/smooth",
+  "nombre": "Smooth",
+  "url": "https://adalcast.github.io/castechmx/smooth/",
+  "guia_md": "https://adalcast.github.io/castechmx/smooth/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Smooth, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/smooth/"
+ },
+ "TINYDROID": {
+  "repo": "zhinea/tinydroid",
+  "nombre": "Tinydroid",
+  "url": "https://adalcast.github.io/castechmx/tinydroid/",
+  "guia_md": "https://adalcast.github.io/castechmx/tinydroid/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Tinydroid, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/tinydroid/"
+ },
+ "POCKETNT": {
+  "repo": "everettjf/PocketNT",
+  "nombre": "PocketNT",
+  "url": "https://adalcast.github.io/castechmx/pocketnt/",
+  "guia_md": "https://adalcast.github.io/castechmx/pocketnt/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de PocketNT, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/pocketnt/"
+ },
+ "TRAPMAN": {
+  "repo": "colombo-77/Trapman",
+  "nombre": "Trapman",
+  "url": "https://adalcast.github.io/castechmx/trapman/",
+  "guia_md": "https://adalcast.github.io/castechmx/trapman/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Trapman, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/trapman/"
+ },
+ "HARDWIRE": {
+  "repo": "Keven-Crick/hardwire",
+  "nombre": "Hardwire",
+  "url": "https://adalcast.github.io/castechmx/hardwire/",
+  "guia_md": "https://adalcast.github.io/castechmx/hardwire/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Hardwire, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/hardwire/"
+ },
+ "MEDIDORES": {
+  "repo": "kedube/esp32-sdr-meter",
+  "nombre": "esp32-sdr-meter",
+  "url": "https://adalcast.github.io/castechmx/medidores/",
+  "guia_md": "https://adalcast.github.io/castechmx/medidores/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de esp32-sdr-meter, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/medidores/"
+ },
+ "VAULTKEY": {
+  "repo": "Mohammask/VaultKey-S3",
+  "nombre": "VaultKey-S3",
+  "url": "https://adalcast.github.io/castechmx/vaultkey/",
+  "guia_md": "https://adalcast.github.io/castechmx/vaultkey/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de VaultKey-S3, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/vaultkey/"
+ },
+ "SATELITES": {
+  "repo": "Keven-Crick/esp32-space-observatory",
+  "nombre": "ESP32 Space Observatory",
+  "url": "https://adalcast.github.io/castechmx/satelites/",
+  "guia_md": "https://adalcast.github.io/castechmx/satelites/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de ESP32 Space Observatory, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/satelites/"
+ },
+ "FRESNEL": {
+  "repo": "adriancubasalvarez/fresnel-guard",
+  "nombre": "Fresnel Guard",
+  "url": "https://adalcast.github.io/castechmx/fresnel/",
+  "guia_md": "https://adalcast.github.io/castechmx/fresnel/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Fresnel Guard, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/fresnel/"
+ },
+ "CLEANYOURTV": {
+  "repo": "Gathin23/cleanyourtv",
+  "nombre": "CleanYourTV",
+  "url": "https://adalcast.github.io/castechmx/cleanyourtv/",
+  "guia_md": "https://adalcast.github.io/castechmx/cleanyourtv/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de CleanYourTV, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/cleanyourtv/"
+ },
+ "FILEE": {
+  "repo": "KnifeLemon/Filee",
+  "nombre": "Filee",
+  "url": "https://adalcast.github.io/castechmx/filee/",
+  "guia_md": "https://adalcast.github.io/castechmx/filee/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Filee, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/filee/"
+ },
+ "PHONEBOX": {
+  "repo": "ersinkoc/phonebox",
+  "nombre": "PhoneBox",
+  "url": "https://adalcast.github.io/castechmx/phonebox/",
+  "guia_md": "https://adalcast.github.io/castechmx/phonebox/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de PhoneBox, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/phonebox/"
+ },
+ "ECHODOT": {
+  "repo": "Gamer92000/echo-dot-assist",
+  "nombre": "echo-dot-assist",
+  "url": "https://adalcast.github.io/castechmx/echodot/",
+  "guia_md": "https://adalcast.github.io/castechmx/echodot/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de echo-dot-assist, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/echodot/"
+ },
+ "REVERSEAPI": {
+  "repo": "kalil0321/reverse-api-engineer",
+  "nombre": "Reverse API Engineer",
+  "url": "https://adalcast.github.io/castechmx/reverseapi/",
+  "guia_md": "https://adalcast.github.io/castechmx/reverseapi/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Reverse API Engineer, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/reverseapi/"
+ },
+ "IPHONEAGENT": {
+  "repo": "onehumanbeing/esp32-iphone-agent",
+  "nombre": "ESP32 iPhone Agent",
+  "url": "https://adalcast.github.io/castechmx/iphoneagent/",
+  "guia_md": "https://adalcast.github.io/castechmx/iphoneagent/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de ESP32 iPhone Agent, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/iphoneagent/"
+ },
+ "AIRPRINT": {
+  "repo": "ngxson/esp32-usb-to-airprint",
+  "nombre": "esp32-usb-to-airprint",
+  "url": "https://adalcast.github.io/castechmx/airprint/",
+  "guia_md": "https://adalcast.github.io/castechmx/airprint/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de esp32-usb-to-airprint, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/airprint/"
+ },
+ "ELV1": {
+  "repo": "emresurucu/ELV1",
+  "nombre": "ELV1",
+  "url": "https://adalcast.github.io/castechmx/elv1/",
+  "guia_md": "https://adalcast.github.io/castechmx/elv1/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de ELV1, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/elv1/"
+ },
+ "APPFLOWY": {
+  "repo": "AppFlowy-IO/AppFlowy",
+  "nombre": "AppFlowy",
+  "url": "https://adalcast.github.io/castechmx/appflowy/",
+  "guia_md": "https://adalcast.github.io/castechmx/appflowy/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de AppFlowy, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/appflowy/"
+ },
+ "CALDIY": {
+  "repo": "calcom/cal.diy",
+  "nombre": "Cal.diy",
+  "url": "https://adalcast.github.io/castechmx/caldiy/",
+  "guia_md": "https://adalcast.github.io/castechmx/caldiy/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Cal.diy, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/caldiy/"
+ },
+ "HANDY": {
+  "repo": "cjpais/Handy",
+  "nombre": "Handy",
+  "url": "https://adalcast.github.io/castechmx/handy/",
+  "guia_md": "https://adalcast.github.io/castechmx/handy/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Handy, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/handy/"
+ },
+ "CHATWOOT": {
+  "repo": "chatwoot/chatwoot",
+  "nombre": "Chatwoot",
+  "url": "https://adalcast.github.io/castechmx/chatwoot/",
+  "guia_md": "https://adalcast.github.io/castechmx/chatwoot/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Chatwoot, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/chatwoot/"
+ },
+ "CAP": {
+  "repo": "CapSoftware/Cap",
+  "nombre": "Cap",
+  "url": "https://adalcast.github.io/castechmx/cap/",
+  "guia_md": "https://adalcast.github.io/castechmx/cap/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Cap, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/cap/"
+ },
+ "OPENPROJECT": {
+  "repo": "opf/openproject",
+  "nombre": "OpenProject",
+  "url": "https://adalcast.github.io/castechmx/openproject/",
+  "guia_md": "https://adalcast.github.io/castechmx/openproject/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de OpenProject, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/openproject/"
+ },
+ "MOSS": {
+  "repo": "OpenMOSS/MOSS-TTS-Nano",
+  "nombre": "MOSS-TTS-Nano",
+  "url": "https://adalcast.github.io/castechmx/moss/",
+  "guia_md": "https://adalcast.github.io/castechmx/moss/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de MOSS-TTS-Nano, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/moss/"
+ },
+ "CIRCUITPLAN": {
+  "repo": "boraiks/circuitplan.com",
+  "nombre": "CircuitPlan",
+  "url": "https://adalcast.github.io/castechmx/circuitplan/",
+  "guia_md": "https://adalcast.github.io/castechmx/circuitplan/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de CircuitPlan, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/circuitplan/"
+ },
+ "ACEMUSIC": {
+  "repo": "ACE-Music/ACE-Music-V1-Flash",
+  "nombre": "ACE Music",
+  "url": "https://adalcast.github.io/castechmx/acemusic/",
+  "guia_md": "https://adalcast.github.io/castechmx/acemusic/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de ACE Music, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/acemusic/"
+ },
+ "OPENUI": {
+  "repo": "21ar/open-ui",
+  "nombre": "Open UI",
+  "url": "https://adalcast.github.io/castechmx/openui/",
+  "guia_md": "https://adalcast.github.io/castechmx/openui/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Open UI, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/openui/"
+ },
+ "BOB": {
+  "repo": "Bndrwe/bob",
+  "nombre": "Bob",
+  "url": "https://adalcast.github.io/castechmx/bob/",
+  "guia_md": "https://adalcast.github.io/castechmx/bob/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Bob, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/bob/"
+ },
+ "CHIPCELL": {
+  "repo": "whstudio123/ChipCell",
+  "nombre": "ChipCell",
+  "url": "https://adalcast.github.io/castechmx/chipcell/",
+  "guia_md": "https://adalcast.github.io/castechmx/chipcell/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de ChipCell, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/chipcell/"
+ },
+ "VOICESTUDIO": {
+  "repo": "debpalash/VoiceStudio",
+  "nombre": "VoiceStudio",
+  "url": "https://adalcast.github.io/castechmx/voicestudio/",
+  "guia_md": "https://adalcast.github.io/castechmx/voicestudio/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de VoiceStudio, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/voicestudio/"
+ },
+ "TAILREMOTE": {
+  "repo": "LewisOrton/tailremote",
+  "nombre": "TailRemote",
+  "url": "https://adalcast.github.io/castechmx/tailremote/",
+  "guia_md": "https://adalcast.github.io/castechmx/tailremote/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de TailRemote, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/tailremote/"
+ },
+ "ANARLOG": {
+  "repo": "fastrepl/anarlog",
+  "nombre": "anarlog",
+  "url": "https://adalcast.github.io/castechmx/anarlog/",
+  "guia_md": "https://adalcast.github.io/castechmx/anarlog/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de anarlog, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/anarlog/"
+ },
+ "GAMEANYTHING": {
+  "repo": "HKUDS/Game-Anything",
+  "nombre": "Game-Anything",
+  "url": "https://adalcast.github.io/castechmx/gameanything/",
+  "guia_md": "https://adalcast.github.io/castechmx/gameanything/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Game-Anything, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/gameanything/"
+ },
+ "TECHO5": {
+  "repo": "HuskerMinion/techo5",
+  "nombre": "TECHO5",
+  "url": "https://adalcast.github.io/castechmx/techo5/",
+  "guia_md": "https://adalcast.github.io/castechmx/techo5/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de TECHO5, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/techo5/"
+ },
+ "ARGUS": {
+  "repo": "Ray-lea/Argus",
+  "nombre": "Argus",
+  "url": "https://adalcast.github.io/castechmx/argus/",
+  "guia_md": "https://adalcast.github.io/castechmx/argus/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Argus, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/argus/"
+ },
+ "LLMFIT": {
+  "repo": "AlexsJones/llmfit",
+  "nombre": "llmfit",
+  "url": "https://adalcast.github.io/castechmx/llmfit/",
+  "guia_md": "https://adalcast.github.io/castechmx/llmfit/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de llmfit, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/llmfit/"
+ },
+ "RATTLE": {
+  "repo": "anthropics/rattle",
+  "nombre": "Rattle",
+  "url": "https://adalcast.github.io/castechmx/rattle/",
+  "guia_md": "https://adalcast.github.io/castechmx/rattle/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Rattle, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/rattle/"
+ },
+ "MITNC": {
+  "repo": "the-shop/mitnc",
+  "nombre": "MITNC",
+  "url": "https://adalcast.github.io/castechmx/mitnc/",
+  "guia_md": "https://adalcast.github.io/castechmx/mitnc/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de MITNC, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/mitnc/"
+ },
+ "APPLEHID": {
+  "repo": "chenshaorong0118/apple-hid-agent",
+  "nombre": "apple-hid-agent",
+  "url": "https://adalcast.github.io/castechmx/applehid/",
+  "guia_md": "https://adalcast.github.io/castechmx/applehid/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de apple-hid-agent, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/applehid/"
+ },
+ "CELOARCADE": {
+  "repo": "celobytes/CeloArcade",
+  "nombre": "Celo Arcade",
+  "url": "https://adalcast.github.io/castechmx/celoarcade/",
+  "guia_md": "https://adalcast.github.io/castechmx/celoarcade/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Celo Arcade, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/celoarcade/"
+ },
+ "STADIA": {
+  "repo": "larsenglund/stadia-s3-bridge",
+  "nombre": "Stadia S3 Bridge",
+  "url": "https://adalcast.github.io/castechmx/stadia/",
+  "guia_md": "https://adalcast.github.io/castechmx/stadia/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Stadia S3 Bridge, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/stadia/"
+ },
+ "IDROID": {
+  "repo": "tiann/iDroid",
+  "nombre": "iDroid",
+  "url": "https://adalcast.github.io/castechmx/idroid/",
+  "guia_md": "https://adalcast.github.io/castechmx/idroid/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de iDroid, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/idroid/"
+ },
+ "NOMODEM": {
+  "repo": "jonathanmuller/NoModem",
+  "nombre": "NoModem",
+  "url": "https://adalcast.github.io/castechmx/nomodem/",
+  "guia_md": "https://adalcast.github.io/castechmx/nomodem/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de NoModem, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/nomodem/"
+ },
+ "HUMANOIT": {
+  "repo": "azakhary/humanoit",
+  "nombre": "Humanoit",
+  "url": "https://adalcast.github.io/castechmx/humanoit/",
+  "guia_md": "https://adalcast.github.io/castechmx/humanoit/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Humanoit, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/humanoit/"
+ },
+ "WSM": {
+  "repo": "mxhm11cr/WSM",
+  "nombre": "WSM",
+  "url": "https://adalcast.github.io/castechmx/wsm/",
+  "guia_md": "https://adalcast.github.io/castechmx/wsm/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de WSM, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/wsm/"
+ },
+ "PAPERCRAFT": {
+  "repo": "xikhar/papercraft",
+  "nombre": "papercraft",
+  "url": "https://adalcast.github.io/castechmx/papercraft/",
+  "guia_md": "https://adalcast.github.io/castechmx/papercraft/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de papercraft, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/papercraft/"
+ },
+ "BLENDER": {
+  "repo": "TiElixir/blender-anything",
+  "nombre": "Blender Anything",
+  "url": "https://adalcast.github.io/castechmx/blender/",
+  "guia_md": "https://adalcast.github.io/castechmx/blender/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Blender Anything, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/blender/"
+ },
+ "BROKERS": {
+  "repo": "gary23w/f-ck_data_brokers",
+  "nombre": "f*ck_data_brokers",
+  "url": "https://adalcast.github.io/castechmx/brokers/",
+  "guia_md": "https://adalcast.github.io/castechmx/brokers/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de f*ck_data_brokers, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/brokers/"
+ },
+ "NEKODROP": {
+  "repo": "zheznanohana/nekodrop",
+  "nombre": "nekodrop",
+  "url": "https://adalcast.github.io/castechmx/nekodrop/",
+  "guia_md": "https://adalcast.github.io/castechmx/nekodrop/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de nekodrop, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/nekodrop/"
+ },
+ "KUROCAT": {
+  "repo": "qianyiai/KuroCat",
+  "nombre": "KuroCat",
+  "url": "https://adalcast.github.io/castechmx/kurocat/",
+  "guia_md": "https://adalcast.github.io/castechmx/kurocat/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de KuroCat, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/kurocat/"
+ },
+ "FREEFALL": {
+  "repo": "walidboulanouar/freefall",
+  "nombre": "Freefall",
+  "url": "https://adalcast.github.io/castechmx/freefall/",
+  "guia_md": "https://adalcast.github.io/castechmx/freefall/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Freefall, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/freefall/"
+ }
+}
