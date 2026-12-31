@@ -197,6 +197,14 @@ body[data-repo] .barra { padding-bottom: 14px; }
 details.todo { margin-top: 6px; }
 details.todo summary { cursor: pointer; color: var(--tenue); font-size: 14px; }
 details.todo pre { white-space: pre-wrap; font: 12.5px/1.55 var(--mono); background: #0B0F15; border: 1px solid var(--linea); border-radius: 12px; padding: 14px; color: #C9D2DC; max-height: 360px; overflow: auto; }
+
+/* Tarjeta cliqueable completa: el enlace del nombre la cubre */
+.tarjeta { cursor: pointer; }
+.cubre { color: inherit; text-decoration: none; }
+.cubre::after { content: ""; position: absolute; inset: 0; border-radius: inherit; z-index: 1; }
+.cubre:focus-visible { outline: none; }
+.tarjeta:has(.cubre:focus-visible) { outline: 2px solid var(--acento); outline-offset: 3px; }
+.t-abajo { position: relative; z-index: 2; }
 </style>
 </head>
 <body data-repo="whstudio123--chipcell">
@@ -343,17 +351,18 @@ details.todo pre { white-space: pre-wrap; font: 12.5px/1.55 var(--mono); backgro
 
   function tarjeta(r) {
     return el('li', {}, el('article', {class: 'tarjeta'},
-      r.imagen && el('a', {class: 'foto', href: ligaGuia(r), tabindex: '-1', 'aria-hidden': 'true'},
+      r.imagen && el('div', {class: 'foto'},
         el('img', {src: r.imagen, alt: '', loading: 'lazy', decoding: 'async', width: 640, height: 400})),
       esNuevo(r) && el('span', {class: 'nuevo'}, 'Nuevo'),
       el('div', {class: 't-arriba'}, el('span', {class: 'cat'}, r.categoria), el('span', {class: 'estrellas', title: 'Estrellas en GitHub'}, '★ ' + miles(r.estrellas))),
-      el('h2', {}, r.nombre),
+      // El enlace del nombre se estira y cubre toda la tarjeta (los botones quedan encima)
+      el('h2', {}, el('a', {class: 'cubre', href: ligaGuia(r)}, r.nombre)),
       el('div', {class: 'slug'}, r.repo),
       el('p', {class: 'gancho'}, r.gancho),
       r.etiquetas.length && el('ul', {class: 'etiquetas', 'aria-label': 'Qué necesitas'}, r.etiquetas.map(e => el('li', {}, e))),
       el('div', {class: 'fecha'}, 'Video del ' + r.fecha_texto),
       el('div', {class: 't-abajo'},
-        el('a', {class: 'boton lleno', href: ligaGuia(r)}, 'Ver guía'),
+        el('a', {class: 'boton lleno', href: ligaGuia(r), tabindex: '-1', 'aria-hidden': 'true'}, 'Ver guía'),
         el('a', {class: 'boton', href: 'https://github.com/' + r.repo, target: '_blank', rel: 'noopener', 'aria-label': 'Abrir ' + r.nombre + ' en GitHub'}, 'GitHub')),
     ));
   }
