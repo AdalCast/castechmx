@@ -1,11 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://adalcast.github.io/castechmx/</loc></url>
+<url><loc>https://adalcast.github.io/castechmx/opengym/</loc></url>
+<url><loc>https://adalcast.github.io/castechmx/everything/</loc></url>
+<url><loc>https://adalcast.github.io/castechmx/nectarlink/</loc></url>
+<url><loc>https://adalcast.github.io/castechmx/bleed/</loc></url>
 <url><loc>https://adalcast.github.io/castechmx/smooth/</loc></url>
 <url><loc>https://adalcast.github.io/castechmx/tinydroid/</loc></url>
 <url><loc>https://adalcast.github.io/castechmx/pocketnt/</loc></url>
-<url><loc>https://adalcast.github.io/castechmx/nobody/</loc></url>
 <url><loc>https://adalcast.github.io/castechmx/trapman/</loc></url>
+<url><loc>https://adalcast.github.io/castechmx/nobody/</loc></url>
 <url><loc>https://adalcast.github.io/castechmx/stemfission/</loc></url>
 <url><loc>https://adalcast.github.io/castechmx/firingorder/</loc></url>
 <url><loc>https://adalcast.github.io/castechmx/hardwire/</loc></url>
