@@ -1,10 +1,24 @@
 {
+ "AGENTREACH": {
+  "repo": "Panniantong/Agent-Reach",
+  "nombre": "Agent Reach",
+  "url": "https://adalcast.github.io/castechmx/agentreach/",
+  "guia_md": "https://adalcast.github.io/castechmx/agentreach/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Agent Reach, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/agentreach/"
+ },
  "OPENGYM": {
   "repo": "DuarteSantos8/openGym",
   "nombre": "openGym",
   "url": "https://adalcast.github.io/castechmx/opengym/",
   "guia_md": "https://adalcast.github.io/castechmx/opengym/guia.md",
   "mensaje": "¡Hola! Aquí tienes la guía de openGym, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/opengym/"
+ },
+ "HORIZON": {
+  "repo": "Thysrael/Horizon",
+  "nombre": "Horizon",
+  "url": "https://adalcast.github.io/castechmx/horizon/",
+  "guia_md": "https://adalcast.github.io/castechmx/horizon/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Horizon, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/horizon/"
  },
  "EVERYTHING": {
   "repo": "HeyPuter/everything",
@@ -13,6 +27,20 @@
   "guia_md": "https://adalcast.github.io/castechmx/everything/guia.md",
   "mensaje": "¡Hola! Aquí tienes la guía de Everything, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/everything/"
  },
+ "SPRITEFORGE": {
+  "repo": "0x0funky/agent-sprite-forge",
+  "nombre": "Agent Sprite Forge",
+  "url": "https://adalcast.github.io/castechmx/spriteforge/",
+  "guia_md": "https://adalcast.github.io/castechmx/spriteforge/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Agent Sprite Forge, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/spriteforge/"
+ },
+ "DEMOLAB": {
+  "repo": "google-gemini/demolab",
+  "nombre": "Gemini DemoLab",
+  "url": "https://adalcast.github.io/castechmx/demolab/",
+  "guia_md": "https://adalcast.github.io/castechmx/demolab/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Gemini DemoLab, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/demolab/"
+ },
  "NECTARLINK": {
   "repo": "thtbee/nectarlink",
   "nombre": "NectarLink",
@@ -20,12 +48,40 @@
   "guia_md": "https://adalcast.github.io/castechmx/nectarlink/guia.md",
   "mensaje": "¡Hola! Aquí tienes la guía de NectarLink, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/nectarlink/"
  },
+ "PECTIN": {
+  "repo": "Cosmo/pectin",
+  "nombre": "Pectin",
+  "url": "https://adalcast.github.io/castechmx/pectin/",
+  "guia_md": "https://adalcast.github.io/castechmx/pectin/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Pectin, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/pectin/"
+ },
  "BLEED": {
   "repo": "anomalyco/bleed",
   "nombre": "Bleed",
   "url": "https://adalcast.github.io/castechmx/bleed/",
   "guia_md": "https://adalcast.github.io/castechmx/bleed/guia.md",
   "mensaje": "¡Hola! Aquí tienes la guía de Bleed, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/bleed/"
+ },
+ "FIGOS": {
+  "repo": "lcoutodemos/figOS",
+  "nombre": "figOS",
+  "url": "https://adalcast.github.io/castechmx/figos/",
+  "guia_md": "https://adalcast.github.io/castechmx/figos/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de figOS, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/figos/"
+ },
+ "ROUNDGAUGE": {
+  "repo": "zhengnanli/round-gauge",
+  "nombre": "Round Gauge",
+  "url": "https://adalcast.github.io/castechmx/roundgauge/",
+  "guia_md": "https://adalcast.github.io/castechmx/roundgauge/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Round Gauge, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/roundgauge/"
+ },
+ "STEADKEY": {
+  "repo": "zhiyi7/steadkey",
+  "nombre": "SteadKey",
+  "url": "https://adalcast.github.io/castechmx/steadkey/",
+  "guia_md": "https://adalcast.github.io/castechmx/steadkey/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de SteadKey, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/steadkey/"
  },
  "SMOOTH": {
   "repo": "fursonek/smooth",
