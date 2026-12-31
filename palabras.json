@@ -20,6 +20,13 @@
   "guia_md": "https://adalcast.github.io/castechmx/pocketnt/guia.md",
   "mensaje": "¡Hola! Aquí tienes la guía de PocketNT, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/pocketnt/"
  },
+ "NOBODY": {
+  "repo": "EddizEge/nobody",
+  "nombre": "Nobody",
+  "url": "https://adalcast.github.io/castechmx/nobody/",
+  "guia_md": "https://adalcast.github.io/castechmx/nobody/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Nobody, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/nobody/"
+ },
  "TRAPMAN": {
   "repo": "colombo-77/Trapman",
   "nombre": "Trapman",
@@ -27,12 +34,40 @@
   "guia_md": "https://adalcast.github.io/castechmx/trapman/guia.md",
   "mensaje": "¡Hola! Aquí tienes la guía de Trapman, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/trapman/"
  },
+ "STEMFISSION": {
+  "repo": "facebookresearch/stem-fission",
+  "nombre": "Stem Fission",
+  "url": "https://adalcast.github.io/castechmx/stemfission/",
+  "guia_md": "https://adalcast.github.io/castechmx/stemfission/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Stem Fission, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/stemfission/"
+ },
+ "FIRINGORDER": {
+  "repo": "Meenic/firing-order",
+  "nombre": "Firing Order",
+  "url": "https://adalcast.github.io/castechmx/firingorder/",
+  "guia_md": "https://adalcast.github.io/castechmx/firingorder/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Firing Order, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/firingorder/"
+ },
  "HARDWIRE": {
   "repo": "Keven-Crick/hardwire",
   "nombre": "Hardwire",
   "url": "https://adalcast.github.io/castechmx/hardwire/",
   "guia_md": "https://adalcast.github.io/castechmx/hardwire/guia.md",
   "mensaje": "¡Hola! Aquí tienes la guía de Hardwire, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/hardwire/"
+ },
+ "CLANRADAR": {
+  "repo": "hurrell87/Clan-Radar",
+  "nombre": "Clan Radar",
+  "url": "https://adalcast.github.io/castechmx/clanradar/",
+  "guia_md": "https://adalcast.github.io/castechmx/clanradar/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Clan Radar, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/clanradar/"
+ },
+ "SPARK": {
+  "repo": "AYproject/XIAO-Robot-Lab",
+  "nombre": "Spark",
+  "url": "https://adalcast.github.io/castechmx/spark/",
+  "guia_md": "https://adalcast.github.io/castechmx/spark/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Spark, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/spark/"
  },
  "MEDIDORES": {
   "repo": "kedube/esp32-sdr-meter",
