@@ -1,4 +1,32 @@
 {
+ "OPENGYM": {
+  "repo": "DuarteSantos8/openGym",
+  "nombre": "openGym",
+  "url": "https://adalcast.github.io/castechmx/opengym/",
+  "guia_md": "https://adalcast.github.io/castechmx/opengym/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de openGym, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/opengym/"
+ },
+ "EVERYTHING": {
+  "repo": "HeyPuter/everything",
+  "nombre": "Everything",
+  "url": "https://adalcast.github.io/castechmx/everything/",
+  "guia_md": "https://adalcast.github.io/castechmx/everything/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Everything, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/everything/"
+ },
+ "NECTARLINK": {
+  "repo": "thtbee/nectarlink",
+  "nombre": "NectarLink",
+  "url": "https://adalcast.github.io/castechmx/nectarlink/",
+  "guia_md": "https://adalcast.github.io/castechmx/nectarlink/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de NectarLink, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/nectarlink/"
+ },
+ "BLEED": {
+  "repo": "anomalyco/bleed",
+  "nombre": "Bleed",
+  "url": "https://adalcast.github.io/castechmx/bleed/",
+  "guia_md": "https://adalcast.github.io/castechmx/bleed/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Bleed, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/bleed/"
+ },
  "SMOOTH": {
   "repo": "fursonek/smooth",
   "nombre": "Smooth",
@@ -20,19 +48,19 @@
   "guia_md": "https://adalcast.github.io/castechmx/pocketnt/guia.md",
   "mensaje": "¡Hola! Aquí tienes la guía de PocketNT, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/pocketnt/"
  },
- "NOBODY": {
-  "repo": "EddizEge/nobody",
-  "nombre": "Nobody",
-  "url": "https://adalcast.github.io/castechmx/nobody/",
-  "guia_md": "https://adalcast.github.io/castechmx/nobody/guia.md",
-  "mensaje": "¡Hola! Aquí tienes la guía de Nobody, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/nobody/"
- },
  "TRAPMAN": {
   "repo": "colombo-77/Trapman",
   "nombre": "Trapman",
   "url": "https://adalcast.github.io/castechmx/trapman/",
   "guia_md": "https://adalcast.github.io/castechmx/trapman/guia.md",
   "mensaje": "¡Hola! Aquí tienes la guía de Trapman, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/trapman/"
+ },
+ "NOBODY": {
+  "repo": "EddizEge/nobody",
+  "nombre": "Nobody",
+  "url": "https://adalcast.github.io/castechmx/nobody/",
+  "guia_md": "https://adalcast.github.io/castechmx/nobody/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Nobody, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/nobody/"
  },
  "STEMFISSION": {
   "repo": "facebookresearch/stem-fission",
