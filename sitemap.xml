@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://adalcast.github.io/castechmx/</loc></url>
+<url><loc>https://adalcast.github.io/castechmx/xiaozhi/</loc></url>
+<url><loc>https://adalcast.github.io/castechmx/wled/</loc></url>
+<url><loc>https://adalcast.github.io/castechmx/crosspoint/</loc></url>
+<url><loc>https://adalcast.github.io/castechmx/sesame/</loc></url>
+<url><loc>https://adalcast.github.io/castechmx/adblock/</loc></url>
 <url><loc>https://adalcast.github.io/castechmx/dbx/</loc></url>
 <url><loc>https://adalcast.github.io/castechmx/opencli/</loc></url>
 <url><loc>https://adalcast.github.io/castechmx/reavideo/</loc></url>
