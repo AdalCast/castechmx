@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>unkernel: Linux completo en tu navegador</title>
+<meta name="description" content="Corre un Linux de verdad adentro del navegador, con terminal, disco, internet y programas que puedes instalar.">
+<meta property="og:title" content="unkernel: Linux completo en tu navegador">
+<meta property="og:description" content="Corre un Linux de verdad adentro del navegador, con terminal, disco, internet y programas que puedes instalar.">
+<meta name="theme-color" content="#07090D">
+<base href="../">
+<link rel="canonical" href="https://adalcast.github.io/castechmx/unkernel/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://adalcast.github.io/castechmx/unkernel/">
+<meta property="og:image" content="https://adalcast.github.io/castechmx/og/pithings--unkernel.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2307090D'/%3E%3Cpath d='M9 11l-4 5 4 5M23 11l4 5-4 5M18 8l-4 16' stroke='%232EE6B6' stroke-width='2.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>:root {
+  --fondo: #07090D;
+  --panel: #10161E;
+  --panel2: #141C26;
+  --linea: #1E2834;
+  --linea2: #2A3644;
+  --texto: #F2F5F8;
+  --tenue: #8A97A6;
+  --acento: #2EE6B6;
+  --acento-osc: #0F3A31;
+  --marcador: #FFE066;
+  --alerta: #FF5A4E;
+  --radio: 14px;
+  --mono: ui-monospace, "SFMono-Regular", "JetBrains Mono", Menlo, Consolas, monospace;
+  --sans: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--fondo); color: var(--texto); font: 16px/1.55 var(--sans); }
+a { color: var(--acento); }
+button, select, input { font: inherit; color: inherit; }
+.marco { width: min(1120px, 100% - 32px); margin-inline: auto; }
+.oculto, .saltar:not(:focus) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.saltar:focus { position: fixed; top: 8px; left: 8px; z-index: 9; background: var(--acento); color: var(--fondo); padding: 8px 12px; border-radius: 8px; }
+:focus-visible { outline: 2px solid var(--acento); outline-offset: 2px; }
+
+/* Encabezado */
+.cabeza {
+  border-bottom: 1px solid var(--linea);
+  background:
+    radial-gradient(900px 320px at 85% -40%, rgba(46, 230, 182, .16), transparent 70%),
+    linear-gradient(transparent 31px, rgba(255, 255, 255, .025) 32px) 0 0 / 100% 32px,
+    linear-gradient(90deg, transparent 31px, rgba(255, 255, 255, .025) 32px) 0 0 / 32px 100%;
+}
+.barra { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 18px 0; flex-wrap: wrap; }
+.marca { font: 800 20px/1 var(--sans); letter-spacing: .06em; color: var(--texto); text-decoration: none; }
+.marca span { color: var(--acento); }
+.redes { display: flex; gap: 8px; flex-wrap: wrap; }
+.redes a {
+  display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; border: 1px solid var(--linea2);
+  border-radius: 999px; color: var(--texto); text-decoration: none; font-size: 14px; background: rgba(16, 22, 30, .7);
+}
+.redes a:hover { border-color: var(--acento); }
+.redes svg { width: 15px; height: 15px; fill: currentColor; }
+.portada { padding: 28px 0 40px; }
+.ceja { margin: 0 0 8px; font: 600 13px/1 var(--mono); text-transform: uppercase; letter-spacing: .14em; color: var(--acento); }
+h1 { margin: 0; font-size: clamp(34px, 6vw, 60px); line-height: 1.02; letter-spacing: -.02em; }
+.bajada { margin: 14px 0 0; max-width: 560px; color: var(--tenue); font-size: 18px; }
+
+/* Controles */
+.controles { display: flex; gap: 12px; margin: 28px 0 14px; flex-wrap: wrap; }
+.buscar { flex: 1 1 260px; }
+.buscar input, .orden select {
+  width: 100%; height: 46px; padding: 0 14px; border-radius: 12px; border: 1px solid var(--linea2); background: var(--panel);
+}
+.buscar input::placeholder { color: var(--tenue); }
+.orden { display: flex; align-items: center; gap: 10px; color: var(--tenue); font-size: 14px; }
+.orden select { width: auto; min-width: 170px; }
+.chips { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 6px; scrollbar-width: thin; }
+.chips button {
+  flex: none; height: 36px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--linea2);
+  background: transparent; cursor: pointer; font-size: 14px; white-space: nowrap;
+}
+.chips button small { color: var(--tenue); margin-left: 4px; font-family: var(--mono); }
+.chips button[aria-pressed="true"] { background: var(--acento); border-color: var(--acento); color: var(--fondo); font-weight: 600; }
+.chips button[aria-pressed="true"] small { color: var(--acento-osc); }
+.cuenta { color: var(--tenue); font-size: 14px; margin: 12px 0; }
+
+/* Tarjetas */
+.rejilla { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+.tarjeta {
+  overflow: hidden;
+  height: 100%; display: flex; flex-direction: column; gap: 10px; padding: 18px; border: 1px solid var(--linea);
+  border-radius: var(--radio); background: var(--panel); transition: border-color .15s, transform .15s;
+}
+.tarjeta:hover { border-color: var(--linea2); transform: translateY(-2px); }
+.foto { display: block; margin: -18px -18px 4px; aspect-ratio: 16 / 10; overflow: hidden; border-radius: var(--radio) var(--radio) 0 0; background: var(--panel2); border-bottom: 1px solid var(--linea); }
+.foto img { width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; display: block; transition: transform .25s; }
+.tarjeta:hover .foto img { transform: scale(1.03); }
+.g-foto { display: block; width: 100%; height: auto; aspect-ratio: 16 / 7; object-fit: cover; background: var(--panel2); border-bottom: 1px solid var(--linea); }
+.boton svg { width: 16px; height: 16px; fill: currentColor; flex: none; }
+.etiquetas { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; padding: 0; margin: 0; }
+.etiquetas li { font-size: 12px; line-height: 1; padding: 6px 9px; border-radius: 999px; background: var(--acento-osc); color: #BFF5E6; border: 1px solid rgba(46, 230, 182, .25); }
+.etiquetas.grande li { font-size: 13px; padding: 7px 11px; }
+.tarjeta { position: relative; }
+.nuevo { position: absolute; top: 12px; left: 12px; z-index: 1; font: 800 12px/1 var(--sans); letter-spacing: .04em; text-transform: uppercase; padding: 7px 10px; border-radius: 8px; background: var(--marcador); color: var(--tinta, #1B1F24); box-shadow: 0 4px 14px rgba(0, 0, 0, .35); }
+.cierre { padding: 18px; border-radius: var(--radio); border: 1px solid rgba(46, 230, 182, .35); background: linear-gradient(135deg, rgba(46, 230, 182, .10), transparent 60%), var(--panel); }
+.cierre strong { display: block; font-size: 20px; margin-bottom: 4px; }
+.cierre p { color: #C9D2DC; margin: 0 0 12px; }
+.t-arriba { display: flex; justify-content: space-between; gap: 8px; align-items: center; }
+.cat { font: 600 11px/1 var(--mono); text-transform: uppercase; letter-spacing: .1em; color: var(--marcador); }
+.estrellas { font: 600 13px/1 var(--mono); color: var(--tenue); white-space: nowrap; }
+.tarjeta h2 { margin: 0; font-size: 21px; line-height: 1.2; }
+.slug { font: 13px/1.3 var(--mono); color: var(--tenue); overflow-wrap: anywhere; }
+.gancho { margin: 0; color: #C9D2DC; flex: 1; }
+.t-abajo { display: flex; gap: 8px; align-items: center; margin-top: 4px; }
+.boton {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: 40px; padding: 0 14px;
+  border-radius: 10px; border: 1px solid var(--linea2); background: transparent; color: var(--texto);
+  text-decoration: none; cursor: pointer; font-size: 14px; font-weight: 600;
+}
+.boton:hover { border-color: var(--acento); }
+.boton.lleno { background: var(--acento); color: var(--fondo); border-color: var(--acento); }
+.boton.lleno:hover { filter: brightness(1.08); }
+.t-abajo .lleno { flex: 1; }
+.fecha { font: 12px var(--mono); color: var(--tenue); }
+.mas { display: flex; justify-content: center; margin: 26px 0 8px; }
+.mas button { height: 46px; padding: 0 26px; border-radius: 12px; border: 1px solid var(--linea2); background: var(--panel); cursor: pointer; font-weight: 600; }
+.mas button:hover { border-color: var(--acento); }
+.vacio { color: var(--tenue); text-align: center; padding: 40px 0; grid-column: 1 / -1; }
+
+/* Guía */
+dialog {
+  width: min(820px, 100% - 20px); max-height: calc(100% - 20px); padding: 0; border: 1px solid var(--linea2);
+  border-radius: 18px; background: var(--fondo); color: var(--texto);
+}
+dialog::backdrop { background: rgba(3, 5, 8, .78); backdrop-filter: blur(3px); }
+.guia { padding: 0 0 26px; }
+.g-cabeza { position: sticky; top: 0; z-index: 2; background: linear-gradient(var(--panel), var(--panel)); border-bottom: 1px solid var(--linea); padding: 20px 22px 16px; }
+.g-cerrar { position: absolute; top: 14px; right: 14px; width: 40px; height: 40px; border-radius: 10px; border: 1px solid var(--linea2); background: var(--fondo); cursor: pointer; font-size: 20px; line-height: 1; }
+.g-cabeza h1, .g-cabeza h2 { margin: 6px 48px 4px 0; font-size: clamp(26px, 4vw, 34px); line-height: 1.1; }
+.datos { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 14px; padding: 0; list-style: none; }
+.datos li { font: 12px/1 var(--mono); padding: 6px 9px; border-radius: 8px; background: var(--panel2); border: 1px solid var(--linea); color: #C9D2DC; }
+.g-botones { display: flex; flex-wrap: wrap; gap: 8px; }
+.g-seccion { padding: 20px 22px 0; }
+.g-seccion h3 { margin: 0 0 10px; font: 700 13px/1 var(--mono); text-transform: uppercase; letter-spacing: .12em; color: var(--acento); }
+.g-seccion p { margin: 0 0 8px; overflow-wrap: anywhere; }
+.g-seccion ul { margin: 0; padding-left: 20px; }
+.g-seccion li { margin: 4px 0; }
+.ojo li::marker { content: "⚠  "; color: var(--marcador); }
+.videos { display: flex; flex-wrap: wrap; gap: 8px; }
+.codigo { margin: 0 0 12px; border: 1px solid var(--linea); border-radius: 12px; overflow: hidden; background: #0B0F15; }
+.codigo-cabeza { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 8px 8px 8px 14px; border-bottom: 1px solid var(--linea); color: var(--tenue); font-size: 13px; }
+.codigo pre { margin: 0; padding: 14px; overflow-x: auto; font: 13.5px/1.6 var(--mono); color: #DDE5EE; white-space: pre; }
+.codigo.prompt pre, details.todo pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+.copiar { height: 32px; padding: 0 12px; border-radius: 8px; border: 1px solid var(--linea2); background: var(--panel); cursor: pointer; font-size: 13px; font-weight: 600; flex: none; }
+.copiar.ok { border-color: var(--acento); color: var(--acento); }
+.nota { color: #C9D2DC; }
+.resumen { border-left: 3px solid var(--marcador); padding-left: 14px; color: #C9D2DC; }
+.relacionados { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 8px; list-style: none; padding: 0 !important; }
+.relacionados a { display: block; color: inherit; text-decoration: none; padding: 12px; border-radius: 12px; border: 1px solid var(--linea); background: var(--panel); }
+.relacionados a:hover { border-color: var(--acento); }
+.relacionados strong { display: block; }
+.relacionados span { font: 12px var(--mono); color: var(--tenue); }
+
+.pie { border-top: 1px solid var(--linea); margin-top: 40px; padding: 26px 0 40px; color: var(--tenue); font-size: 14px; }
+.pie p { margin: 0 0 8px; max-width: 720px; }
+.firma { color: var(--texto); }
+
+@media (max-width: 640px) {
+  .barra { padding: 14px 0 10px; }
+  .portada { padding: 6px 0 18px; }
+  .ceja { display: none; }
+  .bajada { margin-top: 8px; font-size: 16px; line-height: 1.45; }
+  .controles { margin: 16px 0 10px; gap: 8px; }
+  .cuenta { margin: 8px 0; }
+  .orden { width: 100%; }
+  .orden select { flex: 1; }
+  .g-cabeza, .g-seccion { padding-left: 16px; padding-right: 16px; }
+  dialog { width: 100%; max-width: 100%; max-height: 100%; height: 100%; border-radius: 0; border: 0; margin: 0; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* Página propia de un repo */
+.en-pagina { margin: 24px 0 0; border: 1px solid var(--linea); border-radius: 18px; overflow: hidden; background: var(--fondo); }
+.en-pagina .g-cabeza { position: static; }
+.volver { display: block; width: fit-content; margin-bottom: 14px; font-size: 14px; color: var(--acento); text-decoration: none; font-weight: 600; }
+.volver:hover { text-decoration: underline; }
+body[data-repo] .barra { padding-bottom: 14px; }
+.g-seccion .etiquetas { padding-left: 0; }
+.boton.ia { background: linear-gradient(135deg, #2EE6B6, #7CF0D2); color: #07090D; border: 0; font-weight: 700; }
+.boton.ia:hover { filter: brightness(1.07); }
+details.todo { margin-top: 6px; }
+details.todo summary { cursor: pointer; color: var(--tenue); font-size: 14px; }
+details.todo pre { white-space: pre-wrap; font: 12.5px/1.55 var(--mono); background: #0B0F15; border: 1px solid var(--linea); border-radius: 12px; padding: 14px; color: #C9D2DC; max-height: 360px; overflow: auto; }
+
+/* Tarjeta cliqueable completa: el enlace del nombre la cubre */
+.tarjeta { cursor: pointer; }
+.cubre { color: inherit; text-decoration: none; }
+.cubre::after { content: ""; position: absolute; inset: 0; border-radius: inherit; z-index: 1; }
+.cubre:focus-visible { outline: none; }
+.tarjeta:has(.cubre:focus-visible) { outline: 2px solid var(--acento); outline-offset: 3px; }
+.t-abajo { position: relative; z-index: 2; }
+
+.perdido { margin: 20px 0 0; padding: 14px 16px; border: 1px solid var(--marcador); border-radius: 12px; background: var(--panel); overflow-wrap: anywhere; }
+</style>
+</head>
+<body data-repo="pithings--unkernel">
+<a class="saltar" href="#lista">Ir a los repos</a>
+<header class="cabeza">
+  <div class="marco">
+    <div class="barra">
+      <a class="marca" href="#" aria-label="Inicio">CASTECH<span>MX</span></a>
+      <nav class="redes" id="redes" aria-label="Redes de CastechMX"></nav>
+    </div>
+  </div>
+</header>
+
+<main class="marco" id="lista"><article class="guia en-pagina" id="g-cuerpo"><img class="g-foto" src="img/pithings--unkernel.webp" alt="Imagen de unkernel" width="640" height="400"><header class="g-cabeza"><a class="volver" href="./">← Todos los repos</a><span class="cat">Computadora</span><h1 id="g-nombre">unkernel</h1><ul class="datos"><li>Palabra clave UNKERNEL</li><li>pithings/unkernel</li><li>TypeScript</li><li>Licencia GPL-2.0</li><li>Computadora</li><li>★ 8.2 mil</li></ul><div class="g-botones"><button type="button" class="boton ia">✦ Llévatelo a tu IA</button><a class="boton" href="https://github.com/pithings/unkernel" target="_blank" rel="noopener">Abrir en GitHub</a><a class="boton" href="https://unkernel.dev" target="_blank" rel="noopener">Sitio oficial</a><button type="button" class="boton">Copiar enlace</button></div></header><section class="g-seccion"><ul class="etiquetas grande" aria-label="Qué necesitas"><li>En el navegador</li><li>No se instala</li></ul></section><section class="g-seccion"><h3>Qué hace</h3><p>Corre un Linux de verdad adentro del navegador, con terminal, disco, internet y programas que puedes instalar.</p></section><section class="g-seccion"><h3>Qué problema resuelve</h3><p>Quieres practicar Linux sin tocar tu sistema ni armar una máquina virtual.</p></section><section class="g-seccion"><h3>Para quién es</h3><p>Estudiantes, curiosos y programadores que quieren un Linux para pruebas.</p></section><section class="g-seccion"><h3>Requisitos</h3><ul><li>Chrome, Edge, Firefox o Safari, también en el celular</li></ul></section><section class="g-seccion"><h3>Instalación</h3><div class="codigo "><div class="codigo-cabeza"><span>Para usarlo dentro de tu propio proyecto</span><button type="button" class="copiar">Copiar comando</button></div><pre><code>npm install unkernel</code></pre></div><p class="nota">Abre https://unkernel.dev y espera unos segundos. Baja unos 10 MB para arrancar, y lo que hagas se guarda en tu navegador.</p></section><section class="g-seccion"><h3>Llévatelo a tu IA</h3><p class="nota">Un botón y tu IA tiene todo lo de esta guía: qué hace, requisitos, comandos y cuidados. En Claude se abre ya escrito; si no aparece, nomás pega.</p><div class="g-botones"><button type="button" class="boton ia">Abrir en Claude</button><button type="button" class="boton">Copiar todo</button></div><p class="nota" style="margin-top:14px">Con Claude Code, Codex u otro agente con terminal, pégale esto:</p><div class="codigo prompt"><div class="codigo-cabeza"><span>Para tu agente</span><button type="button" class="copiar">Copiar</button></div><pre><code>Lee https://adalcast.github.io/castechmx/unkernel/guia.md y ayúdame a instalarlo siguiendo sus pasos.</code></pre></div><details class="todo"><summary>Ver todo lo que se copia</summary><pre># unkernel (pithings/unkernel)
+
+Guía de CastechMX: https://adalcast.github.io/castechmx/unkernel/
+Repositorio oficial: https://github.com/pithings/unkernel
+Sitio oficial: https://unkernel.dev
+Licencia: GPL-2.0
+
+Esta guía resume el README oficial del repositorio. Si algo no coincide, manda el README oficial.
+
+## Qué hace
+Corre un Linux de verdad adentro del navegador, con terminal, disco, internet y programas que puedes instalar.
+
+## Requisitos
+- Chrome, Edge, Firefox o Safari, también en el celular
+
+## Instalación, según el README oficial
+### Para usarlo dentro de tu propio proyecto
+```
+npm install unkernel
+```
+Abre https://unkernel.dev y espera unos segundos. Baja unos 10 MB para arrancar, y lo que hagas se guarda en tu navegador.
+
+## Consideraciones
+- Los programas pesados corren más lento que en una compu normal
+- No reemplaza tu sistema; si borras los datos del navegador, pierdes lo guardado
+
+## Lo que te pido
+Quiero instalar y probar unkernel (https://github.com/pithings/unkernel).
+1. Lee su README oficial y sigue sus pasos para mi sistema operativo.
+2. Antes de empezar, revisa que mi equipo tenga lo que pide: Chrome, Edge, Firefox o Safari, también en el celular.
+3. Usa solo instrucciones y descargas del repo de GitHub o de https://unkernel.dev. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.
+Al terminar, dime cómo compruebo que funciona y cómo lo desinstalo.
+</pre></details></section><section class="g-seccion"><h3>Resumen del video</h3><div class="resumen"><p>unkernel corre el kernel de Linux adentro del navegador, con terminal, disco, internet y programas que puedes instalar. También abre en el celular y corre programas con ventanas, como Firefox.</p></div></section><section class="g-seccion"><h3>Ventajas</h3><ul><li>Es el kernel de Linux, no una imitación</li><li>Si descompones algo, lo puedes reiniciar desde Settings</li></ul></section><section class="g-seccion"><h3>Consideraciones</h3><ul class="ojo"><li>Los programas pesados corren más lento que en una compu normal</li><li>No reemplaza tu sistema; si borras los datos del navegador, pierdes lo guardado</li></ul></section><section class="g-seccion"><h3>Repositorios relacionados</h3><ul class="relacionados"><li><a href="cleanyourtv/"><strong>CleanYourTV</strong><span>Gathin23/cleanyourtv</span></a></li><li><a href="argus/"><strong>Argus</strong><span>Ray-lea/Argus</span></a></li><li><a href="filee/"><strong>Filee</strong><span>KnifeLemon/Filee</span></a></li><li><a href="tailremote/"><strong>TailRemote</strong><span>LewisOrton/tailremote</span></a></li></ul></section><section class="g-seccion"><div class="cierre"><strong>¿Te sirvió?</strong><p>Seguido salen repos nuevos en los videos. Síguenos para no perderte el siguiente.</p><div class="videos"><a class="boton" href="https://www.youtube.com/@CastechMX" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1z"></path></svg>YouTube</a><a class="boton" href="https://www.instagram.com/castech_mx" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 2.2c2.7 0 3 0 4 .1 2.7.1 4 1.4 4.1 4.1.1 1 .1 1.4.1 4s0 3-.1 4c-.1 2.7-1.4 4-4.1 4.1-1 .1-1.4.1-4 .1s-3 0-4-.1c-2.8-.1-4-1.4-4.1-4.1-.1-1-.1-1.4-.1-4s0-3 .1-4C4 3.7 5.3 2.4 8 2.3c1-.1 1.3-.1 4-.1z"></path></svg>Instagram</a><a class="boton" href="https://www.tiktok.com/@castech.mx" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-1.8-2.5V9.7a5.7 5.7 0 1 0 4.9 5.7V9.1a7.3 7.3 0 0 0 4.3 1.4V7.4a4.3 4.3 0 0 1-3.2-1.6z"></path></svg>TikTok</a></div></div></section></article></main>
+
+<footer class="pie">
+  <div class="marco">
+    <p id="aviso"></p>
+    <p class="firma" id="firma"></p>
+  </div>
+</footer>
+
+<dialog id="guia"></dialog>
+
+<script id="datos" type="application/json">{"sitio": {"titulo": "Repos de CastechMX", "subtitulo": "Los repositorios de GitHub que salieron en los videos, con su guía para instalarlos.", "firma": "Adal", "redes": [{"nombre": "YouTube", "url": "https://www.youtube.com/@CastechMX"}, {"nombre": "Instagram", "url": "https://www.instagram.com/castech_mx"}, {"nombre": "TikTok", "url": "https://www.tiktok.com/@castech.mx"}], "aviso": "Esta página explica lo que dice cada repositorio en su README; no son pruebas propias. Antes de instalar algo, revisa el repo oficial y su licencia.", "por_pagina": 12, "dias_nuevo": 7, "cierre": {"titulo": "¿Te sirvió?", "texto": "Seguido salen repos nuevos en los videos. Síguenos para no perderte el siguiente."}, "url": "https://adalcast.github.io/castechmx/", "mensaje_dm": "¡Hola! Aquí tienes la guía de {nombre}, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. {url}", "contador": "https://castechmx.goatcounter.com/count"}, "repos": [{"id": "t8y2--dbx", "nombre": "DBX", "repo": "t8y2/dbx", "slug": "dbx", "categoria": "Desarrollo", "estrellas": 35665, "fecha": "2027-01-01", "palabra": "DBX"}, {"id": "jackwener--opencli", "nombre": "OpenCLI", "repo": "jackwener/OpenCLI", "slug": "opencli", "categoria": "Desarrollo", "estrellas": 34020, "fecha": "2027-01-01", "palabra": "OPENCLI"}, {"id": "juneyaooo--rea-video", "nombre": "rea-video", "repo": "JuneYaooo/rea-video", "slug": "reavideo", "categoria": "IA y agentes", "estrellas": 23447, "fecha": "2027-01-01", "palabra": "REAVIDEO"}, {"id": "amosblomqvist--learnharness", "nombre": "LearnHarness", "repo": "amosblomqvist/learnharness", "slug": "learnharness", "categoria": "IA y agentes", "estrellas": 20162, "fecha": "2027-01-01", "palabra": "LEARNHARNESS"}, {"id": "erkamyaman--rust-anything", "nombre": "Rust Anything", "repo": "erkamyaman/rust-anything", "slug": "rustanything", "categoria": "Desarrollo", "estrellas": 19101, "fecha": "2027-01-01", "palabra": "RUSTANYTHING"}, {"id": "anomalyco--rune", "nombre": "Rune", "repo": "anomalyco/rune", "slug": "rune", "categoria": "Desarrollo", "estrellas": 15710, "fecha": "2027-01-01", "palabra": "RUNE"}, {"id": "jakeschincariol--replica-skill", "nombre": "Replica", "repo": "Jakeschincariol/replica-skill", "slug": "replica", "categoria": "IA y agentes", "estrellas": 13461, "fecha": "2027-01-01", "palabra": "REPLICA"}, {"id": "storytold--vectorcraft", "nombre": "VectorCraft", "repo": "storytold/vectorcraft", "slug": "vectorcraft", "categoria": "3D, juegos y diseño", "estrellas": 12880, "fecha": "2027-01-01", "palabra": "VECTORCRAFT"}, {"id": "rehan-remade--universal-modder", "nombre": "Universal Modder", "repo": "rehan-remade/universal-modder", "slug": "modder", "categoria": "3D, juegos y diseño", "estrellas": 10448, "fecha": "2027-01-01", "palabra": "MODDER"}, {"id": "storytold--effectcraft", "nombre": "EffectCraft", "repo": "storytold/effectcraft", "slug": "effectcraft", "categoria": "3D, juegos y diseño", "estrellas": 10356, "fecha": "2027-01-01", "palabra": "EFFECTCRAFT"}, {"id": "saadkamal--opensky", "nombre": "Opensky", "repo": "saadkamal/opensky", "slug": "opensky", "categoria": "Computadora", "estrellas": 10282, "fecha": "2027-01-01", "palabra": "OPENSKY"}, {"id": "doorlessai--explainer-video", "nombre": "Explainer Video", "repo": "doorlessai/explainer-video", "slug": "explainer", "categoria": "3D, juegos y diseño", "estrellas": 8533, "fecha": "2027-01-01", "palabra": "EXPLAINER"}, {"id": "nexu-io--opengame", "nombre": "OpenGame", "repo": "nexu-io/opengame", "slug": "opengame", "categoria": "3D, juegos y diseño", "estrellas": 8331, "fecha": "2027-01-01", "palabra": "OPENGAME"}, {"id": "pithings--unkernel", "repo": "pithings/unkernel", "nombre": "unkernel", "categoria": "Computadora", "palabra": "UNKERNEL", "slug": "unkernel", "url": "https://adalcast.github.io/castechmx/unkernel/", "imagen": "img/pithings--unkernel.webp", "etiquetas": ["En el navegador", "No se instala"], "gancho": "Linux completo en tu navegador", "lenguaje": "TypeScript", "licencia": "GPL-2.0", "estrellas": 8165, "sitio": "https://unkernel.dev", "fecha": "2027-01-01", "fecha_texto": "1 ene 2027", "videos": {}, "que_hace": "Corre un Linux de verdad adentro del navegador, con terminal, disco, internet y programas que puedes instalar.", "problema": "Quieres practicar Linux sin tocar tu sistema ni armar una máquina virtual.", "para_quien": "Estudiantes, curiosos y programadores que quieren un Linux para pruebas.", "requisitos": ["Chrome, Edge, Firefox o Safari, también en el celular"], "comandos": [{"titulo": "Para usarlo dentro de tu propio proyecto", "codigo": "npm install unkernel"}], "instalacion_nota": "Abre https://unkernel.dev y espera unos segundos. Baja unos 10 MB para arrancar, y lo que hagas se guarda en tu navegador.", "prompt": "Quiero instalar y probar unkernel (https://github.com/pithings/unkernel).\n1. Lee su README oficial y sigue sus pasos para mi sistema operativo.\n2. Antes de empezar, revisa que mi equipo tenga lo que pide: Chrome, Edge, Firefox o Safari, también en el celular.\n3. Usa solo instrucciones y descargas del repo de GitHub o de https://unkernel.dev. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.\nAl terminar, dime cómo compruebo que funciona y cómo lo desinstalo.", "resumen": ["unkernel corre el kernel de Linux adentro del navegador, con terminal, disco, internet y programas que puedes instalar. También abre en el celular y corre programas con ventanas, como Firefox."], "ventajas": ["Es el kernel de Linux, no una imitación", "Si descompones algo, lo puedes reiniciar desde Settings"], "consideraciones": ["Los programas pesados corren más lento que en una compu normal", "No reemplaza tu sistema; si borras los datos del navegador, pierdes lo guardado"], "comparado_con": [], "contexto": "# unkernel (pithings/unkernel)\n\nGuía de CastechMX: https://adalcast.github.io/castechmx/unkernel/\nRepositorio oficial: https://github.com/pithings/unkernel\nSitio oficial: https://unkernel.dev\nLicencia: GPL-2.0\n\nEsta guía resume el README oficial del repositorio. Si algo no coincide, manda el README oficial.\n\n## Qué hace\nCorre un Linux de verdad adentro del navegador, con terminal, disco, internet y programas que puedes instalar.\n\n## Requisitos\n- Chrome, Edge, Firefox o Safari, también en el celular\n\n## Instalación, según el README oficial\n### Para usarlo dentro de tu propio proyecto\n```\nnpm install unkernel\n```\nAbre https://unkernel.dev y espera unos segundos. Baja unos 10 MB para arrancar, y lo que hagas se guarda en tu navegador.\n\n## Consideraciones\n- Los programas pesados corren más lento que en una compu normal\n- No reemplaza tu sistema; si borras los datos del navegador, pierdes lo guardado\n\n## Lo que te pido\nQuiero instalar y probar unkernel (https://github.com/pithings/unkernel).\n1. Lee su README oficial y sigue sus pasos para mi sistema operativo.\n2. Antes de empezar, revisa que mi equipo tenga lo que pide: Chrome, Edge, Firefox o Safari, también en el celular.\n3. Usa solo instrucciones y descargas del repo de GitHub o de https://unkernel.dev. Antes de correr cualquier script bajado de internet, enséñame qué hace y espera a que te diga que sí.\nAl terminar, dime cómo compruebo que funciona y cómo lo desinstalo.\n"}, {"id": "lymvista--deskdive", "nombre": "DeskDive", "repo": "lymvista/DeskDive", "slug": "deskdive", "categoria": "IA y agentes", "estrellas": 7576, "fecha": "2027-01-01", "palabra": "DESKDIVE"}, {"id": "clipy-recorder--clipy", "nombre": "Clipy", "repo": "clipy-recorder/clipy", "slug": "clipy", "categoria": "Productividad", "estrellas": 6669, "fecha": "2027-01-01", "palabra": "CLIPY"}, {"id": "context-dot-dev--blood-browser", "nombre": "Blood Browser", "repo": "context-dot-dev/blood-browser", "slug": "blood", "categoria": "Desarrollo", "estrellas": 6288, "fecha": "2027-01-01", "palabra": "BLOOD"}, {"id": "frigadehq--yogurt", "nombre": "Yogurt", "repo": "FrigadeHQ/yogurt", "slug": "yogurt", "categoria": "Productividad", "estrellas": 5730, "fecha": "2027-01-01", "palabra": "YOGURT"}, {"id": "mrnote-ai--mrnote", "nombre": "MRNote", "repo": "mrnote-ai/MRNote", "slug": "mrnote", "categoria": "Productividad", "estrellas": 5071, "fecha": "2027-01-01", "palabra": "MRNOTE"}, {"id": "xikhar--pixelcore", "nombre": "pixelcore", "repo": "xikhar/pixelcore", "slug": "pixelcore", "categoria": "3D, juegos y diseño", "estrellas": 4105, "fecha": "2027-01-01", "palabra": "PIXELCORE"}, {"id": "ibelick--skills", "nombre": "ibelick skills", "repo": "ibelick/skills", "slug": "ibelick", "categoria": "3D, juegos y diseño", "estrellas": 3944, "fecha": "2027-01-01", "palabra": "IBELICK"}, {"id": "ritonchain--opentick", "nombre": "OpenTick", "repo": "RitOnchain/opentick", "slug": "opentick", "categoria": "Computadora", "estrellas": 1869, "fecha": "2027-01-01", "palabra": "OPENTICK"}, {"id": "panniantong--agent-reach", "nombre": "Agent Reach", "repo": "Panniantong/Agent-Reach", "slug": "agentreach", "categoria": "IA y agentes", "estrellas": 132141, "fecha": "2026-12-31", "palabra": "AGENTREACH"}, {"id": "duartesantos8--opengym", "nombre": "openGym", "repo": "DuarteSantos8/openGym", "slug": "opengym", "categoria": "Productividad", "estrellas": 28477, "fecha": "2026-12-31", "palabra": "OPENGYM"}, {"id": "thysrael--horizon", "nombre": "Horizon", "repo": "Thysrael/Horizon", "slug": "horizon", "categoria": "IA y agentes", "estrellas": 25239, "fecha": "2026-12-31", "palabra": "HORIZON"}, {"id": "heyputer--everything", "nombre": "Everything", "repo": "HeyPuter/everything", "slug": "everything", "categoria": "Productividad", "estrellas": 19576, "fecha": "2026-12-31", "palabra": "EVERYTHING"}, {"id": "0x0funky--agent-sprite-forge", "nombre": "Agent Sprite Forge", "repo": "0x0funky/agent-sprite-forge", "slug": "spriteforge", "categoria": "3D, juegos y diseño", "estrellas": 16622, "fecha": "2026-12-31", "palabra": "SPRITEFORGE"}, {"id": "google-gemini--demolab", "nombre": "Gemini DemoLab", "repo": "google-gemini/demolab", "slug": "demolab", "categoria": "IA y agentes", "estrellas": 12418, "fecha": "2026-12-31", "palabra": "DEMOLAB"}, {"id": "thtbee--nectarlink", "nombre": "NectarLink", "repo": "thtbee/nectarlink", "slug": "nectarlink", "categoria": "Celular", "estrellas": 11687, "fecha": "2026-12-31", "palabra": "NECTARLINK"}, {"id": "cosmo--pectin", "nombre": "Pectin", "repo": "Cosmo/pectin", "slug": "pectin", "categoria": "Computadora", "estrellas": 2801, "fecha": "2026-12-31", "palabra": "PECTIN"}, {"id": "anomalyco--bleed", "nombre": "Bleed", "repo": "anomalyco/bleed", "slug": "bleed", "categoria": "3D, juegos y diseño", "estrellas": 1978, "fecha": "2026-12-31", "palabra": "BLEED"}, {"id": "lcoutodemos--figos", "nombre": "figOS", "repo": "lcoutodemos/figOS", "slug": "figos", "categoria": "ESP32 y hardware", "estrellas": 404, "fecha": "2026-12-31", "palabra": "FIGOS"}, {"id": "zhengnanli--round-gauge", "nombre": "Round Gauge", "repo": "zhengnanli/round-gauge", "slug": "roundgauge", "categoria": "ESP32 y hardware", "estrellas": 143, "fecha": "2026-12-31", "palabra": "ROUNDGAUGE"}, {"id": "zhiyi7--steadkey", "nombre": "SteadKey", "repo": "zhiyi7/steadkey", "slug": "steadkey", "categoria": "Privacidad y seguridad", "estrellas": 20, "fecha": "2026-12-31", "palabra": "STEADKEY"}, {"id": "fursonek--smooth", "nombre": "Smooth", "repo": "fursonek/smooth", "slug": "smooth", "categoria": "Computadora", "estrellas": 15225, "fecha": "2026-12-30", "palabra": "SMOOTH"}, {"id": "zhinea--tinydroid", "nombre": "Tinydroid", "repo": "zhinea/tinydroid", "slug": "tinydroid", "categoria": "Computadora", "estrellas": 5232, "fecha": "2026-12-30", "palabra": "TINYDROID"}, {"id": "everettjf--pocketnt", "nombre": "PocketNT", "repo": "everettjf/PocketNT", "slug": "pocketnt", "categoria": "Celular", "estrellas": 5139, "fecha": "2026-12-30", "palabra": "POCKETNT"}, {"id": "colombo-77--trapman", "nombre": "Trapman", "repo": "colombo-77/Trapman", "slug": "trapman", "categoria": "Privacidad y seguridad", "estrellas": 2139, "fecha": "2026-12-30", "palabra": "TRAPMAN"}, {"id": "eddizege--nobody", "nombre": "Nobody", "repo": "EddizEge/nobody", "slug": "nobody", "categoria": "3D, juegos y diseño", "estrellas": 1295, "fecha": "2026-12-30", "palabra": "NOBODY"}, {"id": "facebookresearch--stem-fission", "nombre": "Stem Fission", "repo": "facebookresearch/stem-fission", "slug": "stemfission", "categoria": "Voz y audio", "estrellas": 1197, "fecha": "2026-12-30", "palabra": "STEMFISSION"}, {"id": "meenic--firing-order", "nombre": "Firing Order", "repo": "Meenic/firing-order", "slug": "firingorder", "categoria": "Voz y audio", "estrellas": 658, "fecha": "2026-12-30", "palabra": "FIRINGORDER"}, {"id": "keven-crick--hardwire", "nombre": "Hardwire", "repo": "Keven-Crick/hardwire", "slug": "hardwire", "categoria": "ESP32 y hardware", "estrellas": 296, "fecha": "2026-12-30", "palabra": "HARDWIRE"}, {"id": "hurrell87--clan-radar", "nombre": "Clan Radar", "repo": "hurrell87/Clan-Radar", "slug": "clanradar", "categoria": "Privacidad y seguridad", "estrellas": 264, "fecha": "2026-12-30", "palabra": "CLANRADAR"}, {"id": "ayproject--xiao-robot-lab", "nombre": "Spark", "repo": "AYproject/XIAO-Robot-Lab", "slug": "spark", "categoria": "ESP32 y hardware", "estrellas": 174, "fecha": "2026-12-30", "palabra": "SPARK"}, {"id": "kedube--esp32-sdr-meter", "nombre": "esp32-sdr-meter", "repo": "kedube/esp32-sdr-meter", "slug": "medidores", "categoria": "ESP32 y hardware", "estrellas": 55, "fecha": "2026-12-29", "palabra": "MEDIDORES"}, {"id": "mohammask--vaultkey-s3", "nombre": "VaultKey-S3", "repo": "Mohammask/VaultKey-S3", "slug": "vaultkey", "categoria": "Privacidad y seguridad", "estrellas": 33, "fecha": "2026-12-29", "palabra": "VAULTKEY"}, {"id": "keven-crick--esp32-space-observatory", "nombre": "ESP32 Space Observatory", "repo": "Keven-Crick/esp32-space-observatory", "slug": "satelites", "categoria": "ESP32 y hardware", "estrellas": 809, "fecha": "2026-12-28", "palabra": "SATELITES"}, {"id": "adriancubasalvarez--fresnel-guard", "nombre": "Fresnel Guard", "repo": "adriancubasalvarez/fresnel-guard", "slug": "fresnel", "categoria": "ESP32 y hardware", "estrellas": 38, "fecha": "2026-12-27", "palabra": "FRESNEL"}, {"id": "gathin23--cleanyourtv", "nombre": "CleanYourTV", "repo": "Gathin23/cleanyourtv", "slug": "cleanyourtv", "categoria": "Computadora", "estrellas": 68099, "fecha": "2026-12-26", "palabra": "CLEANYOURTV"}, {"id": "knifelemon--filee", "nombre": "Filee", "repo": "KnifeLemon/Filee", "slug": "filee", "categoria": "Computadora", "estrellas": 41714, "fecha": "2026-12-26", "palabra": "FILEE"}, {"id": "ersinkoc--phonebox", "nombre": "PhoneBox", "repo": "ersinkoc/phonebox", "slug": "phonebox", "categoria": "Celular", "estrellas": 21696, "fecha": "2026-12-26", "palabra": "PHONEBOX"}, {"id": "gamer92000--echo-dot-assist", "nombre": "echo-dot-assist", "repo": "Gamer92000/echo-dot-assist", "slug": "echodot", "categoria": "ESP32 y hardware", "estrellas": 4923, "fecha": "2026-12-26", "palabra": "ECHODOT"}, {"id": "kalil0321--reverse-api-engineer", "nombre": "Reverse API Engineer", "repo": "kalil0321/reverse-api-engineer", "slug": "reverseapi", "categoria": "IA y agentes", "estrellas": 18197, "fecha": "2026-12-25", "palabra": "REVERSEAPI"}, {"id": "onehumanbeing--esp32-iphone-agent", "nombre": "ESP32 iPhone Agent", "repo": "onehumanbeing/esp32-iphone-agent", "slug": "iphoneagent", "categoria": "ESP32 y hardware", "estrellas": 6721, "fecha": "2026-12-25", "palabra": "IPHONEAGENT"}, {"id": "ngxson--esp32-usb-to-airprint", "nombre": "esp32-usb-to-airprint", "repo": "ngxson/esp32-usb-to-airprint", "slug": "airprint", "categoria": "ESP32 y hardware", "estrellas": 421, "fecha": "2026-12-25", "palabra": "AIRPRINT"}, {"id": "emresurucu--elv1", "nombre": "ELV1", "repo": "emresurucu/ELV1", "slug": "elv1", "categoria": "ESP32 y hardware", "estrellas": 172, "fecha": "2026-12-25", "palabra": "ELV1"}, {"id": "appflowy-io--appflowy", "nombre": "AppFlowy", "repo": "AppFlowy-IO/AppFlowy", "slug": "appflowy", "categoria": "Productividad", "estrellas": 81162, "fecha": "2026-12-23", "palabra": "APPFLOWY"}, {"id": "calcom--cal-diy", "nombre": "Cal.diy", "repo": "calcom/cal.diy", "slug": "caldiy", "categoria": "Productividad", "estrellas": 51216, "fecha": "2026-12-23", "palabra": "CALDIY"}, {"id": "cjpais--handy", "nombre": "Handy", "repo": "cjpais/Handy", "slug": "handy", "categoria": "Voz y audio", "estrellas": 44547, "fecha": "2026-12-23", "palabra": "HANDY"}, {"id": "chatwoot--chatwoot", "nombre": "Chatwoot", "repo": "chatwoot/chatwoot", "slug": "chatwoot", "categoria": "Productividad", "estrellas": 42190, "fecha": "2026-12-23", "palabra": "CHATWOOT"}, {"id": "capsoftware--cap", "nombre": "Cap", "repo": "CapSoftware/Cap", "slug": "cap", "categoria": "Productividad", "estrellas": 27414, "fecha": "2026-12-23", "palabra": "CAP"}, {"id": "opf--openproject", "nombre": "OpenProject", "repo": "opf/openproject", "slug": "openproject", "categoria": "Productividad", "estrellas": 18705, "fecha": "2026-12-23", "palabra": "OPENPROJECT"}, {"id": "openmoss--moss-tts-nano", "nombre": "MOSS-TTS-Nano", "repo": "OpenMOSS/MOSS-TTS-Nano", "slug": "moss", "categoria": "Voz y audio", "estrellas": 4839, "fecha": "2026-12-23", "palabra": "MOSS"}, {"id": "boraiks--circuitplan-com", "nombre": "CircuitPlan", "repo": "boraiks/circuitplan.com", "slug": "circuitplan", "categoria": "ESP32 y hardware", "estrellas": 450, "fecha": "2026-12-23", "palabra": "CIRCUITPLAN"}, {"id": "ace-music--ace-music-v1-flash", "nombre": "ACE Music", "repo": "ACE-Music/ACE-Music-V1-Flash", "slug": "acemusic", "categoria": "Voz y audio", "estrellas": 9182, "fecha": "2026-12-22", "palabra": "ACEMUSIC"}, {"id": "21ar--open-ui", "nombre": "Open UI", "repo": "21ar/open-ui", "slug": "openui", "categoria": "3D, juegos y diseño", "estrellas": 7079, "fecha": "2026-12-22", "palabra": "OPENUI"}, {"id": "bndrwe--bob", "nombre": "Bob", "repo": "Bndrwe/bob", "slug": "bob", "categoria": "3D, juegos y diseño", "estrellas": 5664, "fecha": "2026-12-22", "palabra": "BOB"}, {"id": "whstudio123--chipcell", "nombre": "ChipCell", "repo": "whstudio123/ChipCell", "slug": "chipcell", "categoria": "ESP32 y hardware", "estrellas": 1359, "fecha": "2026-12-22", "palabra": "CHIPCELL"}, {"id": "debpalash--voicestudio", "nombre": "VoiceStudio", "repo": "debpalash/VoiceStudio", "slug": "voicestudio", "categoria": "Voz y audio", "estrellas": 139267, "fecha": "2026-12-21", "palabra": "VOICESTUDIO"}, {"id": "lewisorton--tailremote", "nombre": "TailRemote", "repo": "LewisOrton/tailremote", "slug": "tailremote", "categoria": "Computadora", "estrellas": 21128, "fecha": "2026-12-21", "palabra": "TAILREMOTE"}, {"id": "fastrepl--anarlog", "nombre": "anarlog", "repo": "fastrepl/anarlog", "slug": "anarlog", "categoria": "Productividad", "estrellas": 15554, "fecha": "2026-12-21", "palabra": "ANARLOG"}, {"id": "hkuds--game-anything", "nombre": "Game-Anything", "repo": "HKUDS/Game-Anything", "slug": "gameanything", "categoria": "IA y agentes", "estrellas": 10282, "fecha": "2026-12-21", "palabra": "GAMEANYTHING"}, {"id": "huskerminion--techo5", "nombre": "TECHO5", "repo": "HuskerMinion/techo5", "slug": "techo5", "categoria": "ESP32 y hardware", "estrellas": 2606, "fecha": "2026-12-21", "palabra": "TECHO5"}, {"id": "ray-lea--argus", "nombre": "Argus", "repo": "Ray-lea/Argus", "slug": "argus", "categoria": "Computadora", "estrellas": 47434, "fecha": "2026-12-20", "palabra": "ARGUS"}, {"id": "alexsjones--llmfit", "nombre": "llmfit", "repo": "AlexsJones/llmfit", "slug": "llmfit", "categoria": "IA y agentes", "estrellas": 42403, "fecha": "2026-12-20", "palabra": "LLMFIT"}, {"id": "anthropics--rattle", "nombre": "Rattle", "repo": "anthropics/rattle", "slug": "rattle", "categoria": "Desarrollo", "estrellas": 34844, "fecha": "2026-12-20", "palabra": "RATTLE"}, {"id": "the-shop--mitnc", "nombre": "MITNC", "repo": "the-shop/mitnc", "slug": "mitnc", "categoria": "Desarrollo", "estrellas": 26782, "fecha": "2026-12-20", "palabra": "MITNC"}, {"id": "chenshaorong0118--apple-hid-agent", "nombre": "apple-hid-agent", "repo": "chenshaorong0118/apple-hid-agent", "slug": "applehid", "categoria": "ESP32 y hardware", "estrellas": 88, "fecha": "2026-12-20", "palabra": "APPLEHID"}, {"id": "celobytes--celoarcade", "nombre": "Celo Arcade", "repo": "celobytes/CeloArcade", "slug": "celoarcade", "categoria": "ESP32 y hardware", "estrellas": 16, "fecha": "2026-12-20", "palabra": "CELOARCADE"}, {"id": "larsenglund--stadia-s3-bridge", "nombre": "Stadia S3 Bridge", "repo": "larsenglund/stadia-s3-bridge", "slug": "stadia", "categoria": "ESP32 y hardware", "estrellas": 10, "fecha": "2026-12-20", "palabra": "STADIA"}, {"id": "tiann--idroid", "nombre": "iDroid", "repo": "tiann/iDroid", "slug": "idroid", "categoria": "Celular", "estrellas": 25513, "fecha": "2026-12-19", "palabra": "IDROID"}, {"id": "jonathanmuller--nomodem", "nombre": "NoModem", "repo": "jonathanmuller/NoModem", "slug": "nomodem", "categoria": "ESP32 y hardware", "estrellas": 12576, "fecha": "2026-12-18", "palabra": "NOMODEM"}, {"id": "azakhary--humanoit", "nombre": "Humanoit", "repo": "azakhary/humanoit", "slug": "humanoit", "categoria": "3D, juegos y diseño", "estrellas": 9428, "fecha": "2026-12-18", "palabra": "HUMANOIT"}, {"id": "mxhm11cr--wsm", "nombre": "WSM", "repo": "mxhm11cr/WSM", "slug": "wsm", "categoria": "Computadora", "estrellas": 9113, "fecha": "2026-12-18", "palabra": "WSM"}, {"id": "xikhar--papercraft", "nombre": "papercraft", "repo": "xikhar/papercraft", "slug": "papercraft", "categoria": "IA y agentes", "estrellas": 5726, "fecha": "2026-12-18", "palabra": "PAPERCRAFT"}, {"id": "tielixir--blender-anything", "nombre": "Blender Anything", "repo": "TiElixir/blender-anything", "slug": "blender", "categoria": "3D, juegos y diseño", "estrellas": 2918, "fecha": "2026-12-18", "palabra": "BLENDER"}, {"id": "gary23w--f-ck_data_brokers", "nombre": "f*ck_data_brokers", "repo": "gary23w/f-ck_data_brokers", "slug": "brokers", "categoria": "Privacidad y seguridad", "estrellas": 14984, "fecha": "2026-12-17", "palabra": "BROKERS"}, {"id": "zheznanohana--nekodrop", "nombre": "nekodrop", "repo": "zheznanohana/nekodrop", "slug": "nekodrop", "categoria": "Computadora", "estrellas": 6602, "fecha": "2026-12-17", "palabra": "NEKODROP"}, {"id": "qianyiai--kurocat", "nombre": "KuroCat", "repo": "qianyiai/KuroCat", "slug": "kurocat", "categoria": "Computadora", "estrellas": 3957, "fecha": "2026-12-17", "palabra": "KUROCAT"}, {"id": "walidboulanouar--freefall", "nombre": "Freefall", "repo": "walidboulanouar/freefall", "slug": "freefall", "categoria": "IA y agentes", "estrellas": 48693, "fecha": "2026-12-16", "palabra": "FREEFALL"}], "actualizado": "2027-01-01"}</script>
+<script>(() => {
+  const D = JSON.parse(document.getElementById('datos').textContent);
+  const S = D.sitio;
+  const REPOS = D.repos;
+  const porId = new Map(REPOS.map(r => [r.id, r]));
+  const $ = id => document.getElementById(id);
+  const estado = {cat: 'Todas', orden: 'recientes', q: '', mostrar: S.por_pagina || 12};
+
+  // Crea elementos sin innerHTML: todo el texto entra como texto.
+  function el(tag, attrs, ...hijos) {
+    const n = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs || {})) {
+      if (v == null || v === false) continue;
+      if (k === 'on') for (const [ev, fn] of Object.entries(v)) n.addEventListener(ev, fn);
+      else if (k === 'class') n.className = v;
+      else n.setAttribute(k, v === true ? '' : v);
+    }
+    for (const h of hijos.flat()) if (h != null && h !== false) n.append(h.nodeType ? h : document.createTextNode(h));
+    return n;
+  }
+
+  const ICONOS = {
+    YouTube: 'M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1z',
+    Instagram: 'M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 2.2c2.7 0 3 0 4 .1 2.7.1 4 1.4 4.1 4.1.1 1 .1 1.4.1 4s0 3-.1 4c-.1 2.7-1.4 4-4.1 4.1-1 .1-1.4.1-4 .1s-3 0-4-.1c-2.8-.1-4-1.4-4.1-4.1-.1-1-.1-1.4-.1-4s0-3 .1-4C4 3.7 5.3 2.4 8 2.3c1-.1 1.3-.1 4-.1z',
+    TikTok: 'M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-1.8-2.5V9.7a5.7 5.7 0 1 0 4.9 5.7V9.1a7.3 7.3 0 0 0 4.3 1.4V7.4a4.3 4.3 0 0 1-3.2-1.6z',
+    Facebook: 'M14 8.5V6.8c0-.8.2-1.3 1.4-1.3H17V2.6c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2H8.2v3.2h2.6V21H14v-9.3h2.6l.4-3.2z',
+  };
+  const icono = nombre => {
+    const ns = 'http://www.w3.org/2000/svg';
+    const svg = document.createElementNS(ns, 'svg');
+    svg.setAttribute('viewBox', '0 0 24 24');
+    svg.setAttribute('aria-hidden', 'true');
+    const p = document.createElementNS(ns, 'path');
+    p.setAttribute('d', ICONOS[nombre] || '');
+    svg.append(p);
+    return svg;
+  };
+
+  const DIA = 86400000;
+  const esNuevo = r => (Date.now() - new Date(r.fecha + 'T12:00:00').getTime()) / DIA < (S.dias_nuevo || 7);
+  const miles = n => n >= 1000 ? (n / 1000).toLocaleString('es-MX', {maximumFractionDigits: n >= 10000 ? 0 : 1}) + ' mil' : String(n);
+  const sinAcentos = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const textoBusqueda = r => sinAcentos([r.nombre, r.repo, r.gancho, r.categoria, r.que_hace || '', (r.requisitos || []).join(' '), (r.etiquetas || []).join(' '), r.palabra].join(' '));
+  // En el archivo de vista previa no existen las páginas: la guía se abre en ventana
+  const LOCAL = location.protocol === 'file:';
+  const ligaGuia = r => LOCAL ? '#/guia/' + r.id : r.slug + '/';
+
+  async function copiar(texto, boton) {
+    try {
+      await navigator.clipboard.writeText(texto);
+    } catch {
+      const t = el('textarea', {style: 'position:fixed;opacity:0'}, texto);
+      document.body.append(t); t.select(); document.execCommand('copy'); t.remove();
+    }
+    const antes = boton.textContent;
+    boton.textContent = 'Copiado'; boton.classList.add('ok');
+    setTimeout(() => { boton.textContent = antes; boton.classList.remove('ok'); }, 1600);
+  }
+
+  // Encabezado y pie
+  for (const red of S.redes) $('redes').append(el('a', {href: red.url, target: '_blank', rel: 'noopener'}, icono(red.nombre), red.nombre));
+  $('aviso').textContent = S.aviso;
+  const [ay, am, ad] = D.actualizado.split('-');
+  $('firma').textContent = `Hecho por ${S.firma} · CastechMX · Actualizado el ${Number(ad)}/${Number(am)}/${ay}`;
+
+  // Categorías
+  const cats = [...new Set(REPOS.map(r => r.categoria))].sort((a, b) => a.localeCompare(b, 'es'));
+  const contar = c => c === 'Todas' ? REPOS.length : REPOS.filter(r => r.categoria === c).length;
+  function pintarChips() {
+    $('chips').replaceChildren(...['Todas', ...cats].map(c => el('button', {
+      type: 'button', 'aria-pressed': String(estado.cat === c),
+      on: {click: () => { estado.cat = c; estado.mostrar = S.por_pagina || 12; pintarChips(); pintar(); }},
+    }, c, el('small', {}, contar(c)))));
+  }
+
+  function filtrados() {
+    const q = sinAcentos(estado.q.trim());
+    const exacta = REPOS.find(r => sinAcentos(r.palabra) === q);
+    let lista = REPOS.filter(r => (estado.cat === 'Todas' || r.categoria === estado.cat) && (!q || q.split(/\s+/).every(p => textoBusqueda(r).includes(p))));
+    if (estado.orden === 'destacados') lista = [...lista].sort((a, b) => b.estrellas - a.estrellas);
+    else if (estado.orden === 'az') lista = [...lista].sort((a, b) => a.nombre.localeCompare(b.nombre, 'es', {sensitivity: 'base'}));
+    else lista = [...lista].sort((a, b) => b.fecha.localeCompare(a.fecha) || b.estrellas - a.estrellas);
+    if (exacta) lista = [exacta, ...lista.filter(r => r !== exacta)];
+    return lista;
+  }
+
+  function tarjeta(r) {
+    return el('li', {}, el('article', {class: 'tarjeta'},
+      r.imagen && el('div', {class: 'foto'},
+        el('img', {src: r.imagen, alt: '', loading: 'lazy', decoding: 'async', width: 640, height: 400})),
+      esNuevo(r) && el('span', {class: 'nuevo'}, 'Nuevo'),
+      el('div', {class: 't-arriba'}, el('span', {class: 'cat'}, r.categoria), el('span', {class: 'estrellas', title: 'Estrellas en GitHub'}, '★ ' + miles(r.estrellas))),
+      // El enlace del nombre se estira y cubre toda la tarjeta (los botones quedan encima)
+      el('h2', {}, el('a', {class: 'cubre', href: ligaGuia(r)}, r.nombre)),
+      el('div', {class: 'slug'}, r.repo),
+      el('p', {class: 'gancho'}, r.gancho),
+      r.etiquetas.length && el('ul', {class: 'etiquetas', 'aria-label': 'Qué necesitas'}, r.etiquetas.map(e => el('li', {}, e))),
+      el('div', {class: 'fecha'}, 'Video del ' + r.fecha_texto),
+      el('div', {class: 't-abajo'},
+        el('a', {class: 'boton lleno', href: ligaGuia(r), tabindex: '-1', 'aria-hidden': 'true'}, 'Ver guía'),
+        el('a', {class: 'boton', href: 'https://github.com/' + r.repo, target: '_blank', rel: 'noopener', 'aria-label': 'Abrir ' + r.nombre + ' en GitHub'}, 'GitHub')),
+    ));
+  }
+
+  function pintar() {
+    const lista = filtrados();
+    const visibles = lista.slice(0, estado.mostrar);
+    $('rejilla').replaceChildren(...(visibles.length ? visibles.map(tarjeta) : [el('li', {class: 'vacio'}, 'No hay repos con esa búsqueda.')]));
+    $('cuenta').textContent = lista.length === REPOS.length ? `${lista.length} repos` : `${lista.length} de ${REPOS.length} repos`;
+    $('mas').hidden = visibles.length >= lista.length;
+  }
+
+  if ($('q')) { // las páginas de repo no llevan buscador ni lista
+    $('q').addEventListener('input', e => { estado.q = e.target.value; estado.mostrar = S.por_pagina || 12; pintar(); });
+    $('orden').addEventListener('change', e => { estado.orden = e.target.value; pintar(); });
+    $('mas').addEventListener('click', () => { estado.mostrar += S.por_pagina || 12; pintar(); });
+  }
+
+  // Guía
+  const dlg = $('guia');
+  const seccion = (titulo, ...contenido) => el('section', {class: 'g-seccion'}, el('h3', {}, titulo), ...contenido);
+  const lista = (items, clase) => el('ul', {class: clase}, items.map(i => el('li', {}, i)));
+  const bloque = (titulo, codigo, etiqueta, clase) => {
+    const b = el('button', {type: 'button', class: 'copiar'}, etiqueta);
+    b.addEventListener('click', () => copiar(codigo, b));
+    return el('div', {class: 'codigo ' + (clase || '')}, el('div', {class: 'codigo-cabeza'}, el('span', {}, titulo), b), el('pre', {}, el('code', {}, codigo.trimEnd())));
+  };
+  const VIDEO = {youtube: 'YouTube', instagram: 'Instagram', tiktok: 'TikTok', facebook: 'Facebook'};
+
+  const PAGINA = document.body.dataset.repo; // página propia de un repo
+  async function llevarIA(r, boton) {
+    // Copia todo y abre Claude con el texto ya escrito; si no se llena solo, basta pegar
+    await copiar(r.contexto, boton);
+    window.open('https://claude.ai/new?q=' + encodeURIComponent(r.contexto.slice(0, 14000)), '_blank', 'noopener');
+  }
+  function abrir(r) {
+    const enlace = PAGINA ? location.href.split('#')[0] : location.href.split('#')[0] + '#/guia/' + r.id;
+    // En el celular abre el menú de compartir; si no existe, copia el enlace
+    const puedeCompartir = typeof navigator.share === 'function';
+    const botonEnlace = el('button', {type: 'button', class: 'boton'}, puedeCompartir ? 'Compartir' : 'Copiar enlace');
+    botonEnlace.addEventListener('click', async () => {
+      if (puedeCompartir) {
+        try { await navigator.share({title: r.nombre + ' · ' + S.titulo, text: r.gancho, url: enlace}); return; }
+        catch (e) { if (e.name === 'AbortError') return; }
+      }
+      copiar(enlace, botonEnlace);
+    });
+    const datos = ['Palabra clave ' + r.palabra, r.repo, r.lenguaje, r.licencia && 'Licencia ' + r.licencia, r.categoria, '★ ' + miles(r.estrellas)].filter(Boolean);
+    const partes = [
+      r.imagen && el('img', {class: 'g-foto', src: r.imagen, alt: 'Imagen de ' + r.nombre, width: 640, height: 400}),
+      el('header', {class: 'g-cabeza'},
+        PAGINA ? el('a', {class: 'volver', href: './'}, '← Todos los repos') : el('button', {type: 'button', class: 'g-cerrar', 'aria-label': 'Cerrar', on: {click: cerrar}}, '×'),
+                el('span', {class: 'cat'}, r.categoria),
+        el(PAGINA ? 'h1' : 'h2', {id: 'g-nombre'}, r.nombre),
+        el('ul', {class: 'datos'}, datos.map(d => el('li', {}, d))),
+        el('div', {class: 'g-botones'},
+          (() => { const b = el('button', {type: 'button', class: 'boton ia'}, '✦ Llévatelo a tu IA'); b.addEventListener('click', () => llevarIA(r, b)); return b; })(),
+          el('a', {class: 'boton', href: 'https://github.com/' + r.repo, target: '_blank', rel: 'noopener'}, 'Abrir en GitHub'),
+          r.sitio && el('a', {class: 'boton', href: r.sitio, target: '_blank', rel: 'noopener'}, 'Sitio oficial'),
+          botonEnlace)),
+    ];
+    const vids = Object.entries(r.videos).filter(([k]) => VIDEO[k]);
+    if (vids.length) partes.push(seccion('Ver video', el('div', {class: 'videos'}, vids.map(([k, url]) => el('a', {class: 'boton', href: url, target: '_blank', rel: 'noopener'}, icono(VIDEO[k]), VIDEO[k])))));
+    if (r.que_hace) partes.push(seccion('Qué hace', el('p', {}, r.que_hace)));
+    if (r.problema) partes.push(seccion('Qué problema resuelve', el('p', {}, r.problema)));
+    if (r.para_quien) partes.push(seccion('Para quién es', el('p', {}, r.para_quien)));
+    if (r.requisitos.length) partes.push(seccion('Requisitos', lista(r.requisitos)));
+    if (r.comandos.length || r.instalacion_nota) partes.push(seccion('Instalación',
+      r.comandos.map(c => bloque(c.titulo, c.codigo, 'Copiar comando')),
+      r.instalacion_nota && el('p', {class: 'nota'}, r.instalacion_nota)));
+    const bClaude = el('button', {type: 'button', class: 'boton ia'}, 'Abrir en Claude');
+    bClaude.addEventListener('click', () => llevarIA(r, bClaude));
+    const bTodo = el('button', {type: 'button', class: 'boton'}, 'Copiar todo');
+    bTodo.addEventListener('click', () => copiar(r.contexto, bTodo));
+    partes.push(seccion('Llévatelo a tu IA',
+      el('p', {class: 'nota'}, 'Un botón y tu IA tiene todo lo de esta guía: qué hace, requisitos, comandos y cuidados. En Claude se abre ya escrito; si no aparece, nomás pega.'),
+      el('div', {class: 'g-botones'}, bClaude, bTodo),
+      el('p', {class: 'nota', style: 'margin-top:14px'}, 'Con Claude Code, Codex u otro agente con terminal, pégale esto:'),
+      bloque('Para tu agente', 'Lee ' + r.url + 'guia.md y ayúdame a instalarlo siguiendo sus pasos.', 'Copiar', 'prompt'),
+      el('details', {class: 'todo'}, el('summary', {}, 'Ver todo lo que se copia'), el('pre', {}, r.contexto))));
+    if (r.resumen.length) partes.push(seccion('Resumen del video', el('div', {class: 'resumen'}, r.resumen.map(p => el('p', {}, p)))));
+    if (r.ventajas.length) partes.push(seccion('Ventajas', lista(r.ventajas)));
+    if (r.consideraciones.length) partes.push(seccion('Consideraciones', lista(r.consideraciones, 'ojo')));
+    if (r.comparado_con.length) partes.push(seccion('Comparado con', lista(r.comparado_con)));
+    if (r.etiquetas.length) partes.splice(partes.findIndex(x => x && x.classList && x.classList.contains('g-cabeza')) + 1, 0,
+      el('section', {class: 'g-seccion'}, el('ul', {class: 'etiquetas grande', 'aria-label': 'Qué necesitas'}, r.etiquetas.map(e => el('li', {}, e)))));
+    const rel = REPOS.filter(x => x.categoria === r.categoria && x.id !== r.id).sort((a, b) => b.estrellas - a.estrellas).slice(0, 4);
+    if (rel.length) partes.push(seccion('Repositorios relacionados', el('ul', {class: 'relacionados'}, rel.map(x => el('li', {},
+      el('a', {href: ligaGuia(x)}, el('strong', {}, x.nombre), el('span', {}, x.repo)))))));
+    if (S.cierre) partes.push(el('section', {class: 'g-seccion'}, el('div', {class: 'cierre'},
+      el('strong', {}, S.cierre.titulo), el('p', {}, S.cierre.texto),
+      el('div', {class: 'videos'}, S.redes.map(red => el('a', {class: 'boton', href: red.url, target: '_blank', rel: 'noopener'}, icono(red.nombre), red.nombre))))));
+    $('g-cuerpo').replaceChildren(...partes.filter(Boolean));
+    document.title = r.nombre + ' · ' + S.titulo;
+    if (PAGINA) return;
+    if (!dlg.open) dlg.showModal();
+    dlg.scrollTop = 0;
+  }
+
+  function cerrar() {
+    if (dlg.open) dlg.close();
+    if (location.hash) history.pushState('', document.title, location.pathname + location.search);
+    document.title = S.titulo;
+  }
+  dlg.addEventListener('close', () => { if (location.hash.startsWith('#/guia/')) cerrar(); });
+  dlg.addEventListener('click', e => { if (e.target === dlg) cerrar(); });
+
+  function ruta() {
+    const m = location.hash.match(/^#\/guia\/(.+)$/);
+    const r = m && porId.get(decodeURIComponent(m[1]));
+    if (r) abrir(r); else if (dlg.open) { dlg.close(); document.title = S.titulo; }
+  }
+  window.addEventListener('hashchange', ruta);
+
+  if (PAGINA) {
+    // En la página del repo la guía va en la página misma, sin ventana
+    const g = $('g-cuerpo');
+    $('lista').replaceChildren(g);
+    g.classList.add('en-pagina');
+    abrir(porId.get(PAGINA));
+    return;
+  }
+  // Página de error: si la palabra venía en mayúsculas o con acentos, manda a su guía
+  if ('perdida' in document.body.dataset) {
+    let resto = location.pathname.slice(new URL(S.url).pathname.length);
+    try { resto = decodeURIComponent(resto); } catch { /* dirección mal escrita: se usa tal cual */ }
+    const [palabra, archivo] = resto.split('/');
+    const limpia = sinAcentos(palabra).replace(/[^a-z0-9]/g, '');
+    const r = REPOS.find(x => x.slug === limpia);
+    // Si ya venía bien escrita, no se redirige: evita dar vueltas si faltara la página
+    if (r && palabra !== r.slug) {
+      location.replace(r.slug + '/' + ((archivo || '').toLowerCase() === 'guia.md' ? 'guia.md' : ''));
+      return;
+    }
+    $('perdido').textContent = `No encontré «${palabra.slice(0, 40)}». Revisa cómo se escribe la palabra o búscala aquí abajo.`;
+    $('perdido').hidden = false;
+  }
+  pintarChips();
+  pintar();
+  ruta();
+})();
+</script>
+<script data-goatcounter="https://castechmx.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
