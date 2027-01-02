@@ -1,4 +1,158 @@
 {
+ "DBX": {
+  "repo": "t8y2/dbx",
+  "nombre": "DBX",
+  "url": "https://adalcast.github.io/castechmx/dbx/",
+  "guia_md": "https://adalcast.github.io/castechmx/dbx/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de DBX, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/dbx/"
+ },
+ "OPENCLI": {
+  "repo": "jackwener/OpenCLI",
+  "nombre": "OpenCLI",
+  "url": "https://adalcast.github.io/castechmx/opencli/",
+  "guia_md": "https://adalcast.github.io/castechmx/opencli/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de OpenCLI, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/opencli/"
+ },
+ "REAVIDEO": {
+  "repo": "JuneYaooo/rea-video",
+  "nombre": "rea-video",
+  "url": "https://adalcast.github.io/castechmx/reavideo/",
+  "guia_md": "https://adalcast.github.io/castechmx/reavideo/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de rea-video, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/reavideo/"
+ },
+ "LEARNHARNESS": {
+  "repo": "amosblomqvist/learnharness",
+  "nombre": "LearnHarness",
+  "url": "https://adalcast.github.io/castechmx/learnharness/",
+  "guia_md": "https://adalcast.github.io/castechmx/learnharness/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de LearnHarness, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/learnharness/"
+ },
+ "RUSTANYTHING": {
+  "repo": "erkamyaman/rust-anything",
+  "nombre": "Rust Anything",
+  "url": "https://adalcast.github.io/castechmx/rustanything/",
+  "guia_md": "https://adalcast.github.io/castechmx/rustanything/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Rust Anything, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/rustanything/"
+ },
+ "RUNE": {
+  "repo": "anomalyco/rune",
+  "nombre": "Rune",
+  "url": "https://adalcast.github.io/castechmx/rune/",
+  "guia_md": "https://adalcast.github.io/castechmx/rune/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Rune, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/rune/"
+ },
+ "REPLICA": {
+  "repo": "Jakeschincariol/replica-skill",
+  "nombre": "Replica",
+  "url": "https://adalcast.github.io/castechmx/replica/",
+  "guia_md": "https://adalcast.github.io/castechmx/replica/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Replica, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/replica/"
+ },
+ "VECTORCRAFT": {
+  "repo": "storytold/vectorcraft",
+  "nombre": "VectorCraft",
+  "url": "https://adalcast.github.io/castechmx/vectorcraft/",
+  "guia_md": "https://adalcast.github.io/castechmx/vectorcraft/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de VectorCraft, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/vectorcraft/"
+ },
+ "MODDER": {
+  "repo": "rehan-remade/universal-modder",
+  "nombre": "Universal Modder",
+  "url": "https://adalcast.github.io/castechmx/modder/",
+  "guia_md": "https://adalcast.github.io/castechmx/modder/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Universal Modder, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/modder/"
+ },
+ "EFFECTCRAFT": {
+  "repo": "storytold/effectcraft",
+  "nombre": "EffectCraft",
+  "url": "https://adalcast.github.io/castechmx/effectcraft/",
+  "guia_md": "https://adalcast.github.io/castechmx/effectcraft/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de EffectCraft, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/effectcraft/"
+ },
+ "OPENSKY": {
+  "repo": "saadkamal/opensky",
+  "nombre": "Opensky",
+  "url": "https://adalcast.github.io/castechmx/opensky/",
+  "guia_md": "https://adalcast.github.io/castechmx/opensky/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Opensky, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/opensky/"
+ },
+ "EXPLAINER": {
+  "repo": "doorlessai/explainer-video",
+  "nombre": "Explainer Video",
+  "url": "https://adalcast.github.io/castechmx/explainer/",
+  "guia_md": "https://adalcast.github.io/castechmx/explainer/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Explainer Video, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/explainer/"
+ },
+ "OPENGAME": {
+  "repo": "nexu-io/opengame",
+  "nombre": "OpenGame",
+  "url": "https://adalcast.github.io/castechmx/opengame/",
+  "guia_md": "https://adalcast.github.io/castechmx/opengame/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de OpenGame, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/opengame/"
+ },
+ "UNKERNEL": {
+  "repo": "pithings/unkernel",
+  "nombre": "unkernel",
+  "url": "https://adalcast.github.io/castechmx/unkernel/",
+  "guia_md": "https://adalcast.github.io/castechmx/unkernel/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de unkernel, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/unkernel/"
+ },
+ "DESKDIVE": {
+  "repo": "lymvista/DeskDive",
+  "nombre": "DeskDive",
+  "url": "https://adalcast.github.io/castechmx/deskdive/",
+  "guia_md": "https://adalcast.github.io/castechmx/deskdive/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de DeskDive, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/deskdive/"
+ },
+ "CLIPY": {
+  "repo": "clipy-recorder/clipy",
+  "nombre": "Clipy",
+  "url": "https://adalcast.github.io/castechmx/clipy/",
+  "guia_md": "https://adalcast.github.io/castechmx/clipy/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Clipy, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/clipy/"
+ },
+ "BLOOD": {
+  "repo": "context-dot-dev/blood-browser",
+  "nombre": "Blood Browser",
+  "url": "https://adalcast.github.io/castechmx/blood/",
+  "guia_md": "https://adalcast.github.io/castechmx/blood/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Blood Browser, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/blood/"
+ },
+ "YOGURT": {
+  "repo": "FrigadeHQ/yogurt",
+  "nombre": "Yogurt",
+  "url": "https://adalcast.github.io/castechmx/yogurt/",
+  "guia_md": "https://adalcast.github.io/castechmx/yogurt/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Yogurt, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/yogurt/"
+ },
+ "MRNOTE": {
+  "repo": "mrnote-ai/MRNote",
+  "nombre": "MRNote",
+  "url": "https://adalcast.github.io/castechmx/mrnote/",
+  "guia_md": "https://adalcast.github.io/castechmx/mrnote/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de MRNote, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/mrnote/"
+ },
+ "PIXELCORE": {
+  "repo": "xikhar/pixelcore",
+  "nombre": "pixelcore",
+  "url": "https://adalcast.github.io/castechmx/pixelcore/",
+  "guia_md": "https://adalcast.github.io/castechmx/pixelcore/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de pixelcore, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/pixelcore/"
+ },
+ "IBELICK": {
+  "repo": "ibelick/skills",
+  "nombre": "ibelick skills",
+  "url": "https://adalcast.github.io/castechmx/ibelick/",
+  "guia_md": "https://adalcast.github.io/castechmx/ibelick/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de ibelick skills, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/ibelick/"
+ },
+ "OPENTICK": {
+  "repo": "RitOnchain/opentick",
+  "nombre": "OpenTick",
+  "url": "https://adalcast.github.io/castechmx/opentick/",
+  "guia_md": "https://adalcast.github.io/castechmx/opentick/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de OpenTick, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/opentick/"
+ },
  "AGENTREACH": {
   "repo": "Panniantong/Agent-Reach",
   "nombre": "Agent Reach",
