@@ -1,4 +1,39 @@
 {
+ "XIAOZHI": {
+  "repo": "78/xiaozhi-esp32",
+  "nombre": "XiaoZhi",
+  "url": "https://adalcast.github.io/castechmx/xiaozhi/",
+  "guia_md": "https://adalcast.github.io/castechmx/xiaozhi/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de XiaoZhi, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/xiaozhi/"
+ },
+ "WLED": {
+  "repo": "wled/WLED",
+  "nombre": "WLED",
+  "url": "https://adalcast.github.io/castechmx/wled/",
+  "guia_md": "https://adalcast.github.io/castechmx/wled/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de WLED, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/wled/"
+ },
+ "CROSSPOINT": {
+  "repo": "crosspoint-reader/crosspoint-reader",
+  "nombre": "CrossPoint",
+  "url": "https://adalcast.github.io/castechmx/crosspoint/",
+  "guia_md": "https://adalcast.github.io/castechmx/crosspoint/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de CrossPoint, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/crosspoint/"
+ },
+ "SESAME": {
+  "repo": "dorianborian/sesame-robot",
+  "nombre": "Sesame",
+  "url": "https://adalcast.github.io/castechmx/sesame/",
+  "guia_md": "https://adalcast.github.io/castechmx/sesame/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de Sesame, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/sesame/"
+ },
+ "ADBLOCK": {
+  "repo": "M-Abozaid/esp32-c3-adblock",
+  "nombre": "C3 AdBlock",
+  "url": "https://adalcast.github.io/castechmx/adblock/",
+  "guia_md": "https://adalcast.github.io/castechmx/adblock/guia.md",
+  "mensaje": "¡Hola! Aquí tienes la guía de C3 AdBlock, qué hace, qué necesitas y cómo instalarlo, con un botón para llevártela a tu IA. https://adalcast.github.io/castechmx/adblock/"
+ },
  "DBX": {
   "repo": "t8y2/dbx",
   "nombre": "DBX",
